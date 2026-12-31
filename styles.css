@@ -171,6 +171,10 @@ h1 { font-size: clamp(56px, 7.6vw, 108px); font-weight: 800; line-height: .92; }
 .sponsor-logo img { max-height: 104px; max-width: 220px; width: auto; }
 .sponsor-logo .tall { max-height: 134px; mix-blend-mode: multiply; }
 .sponsor-logo .badge { max-height: 156px; }
+.sponsor-logo.pair { gap: 28px; }
+.sponsor-logo.pair img { min-width: 0; height: auto; }
+.sponsor-logo.pair img:first-child { max-width: min(190px, 46%); }
+.sponsor-logo.pair .badge { max-width: 46%; }
 .wordmark { font: 800 40px/.95 var(--display); }
 .sponsor h4 { margin-bottom: 10px; }
 .sponsor .more { margin-top: 8px; }
