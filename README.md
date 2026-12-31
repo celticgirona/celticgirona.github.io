@@ -26,6 +26,7 @@ Web oficial del **Cèltic Girona — Gaèlic Futbol Club**, desenvolupada amb HT
 - Enllaços a xarxes socials i botiga oficial.
 - Vídeos i imatges locals o allotjats externament.
 - Planificador PWA de sessions i biblioteca d’exercicis GAA.
+- Pàgina `habilitats/index.html` amb 16 habilitats del futbol gaèlic explicades en català (imatges a `habilitats/img/`).
 - Compatibilitat amb Netlify i GitHub Pages.
 
 ## Seccions de la web
