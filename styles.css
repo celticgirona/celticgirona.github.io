@@ -20,6 +20,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
+/* La forma catalana de "l·l" de la font Barlow posa el punt damunt de la primera ela; així es veu "col·laboradors" amb el punt volat al mig. */
+*, *::before, *::after { font-feature-settings: "locl" 0 !important; }
 [hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--white); color: var(--ink); font: 17px/1.6 var(--body); color-scheme: light; overflow-x: clip; }
