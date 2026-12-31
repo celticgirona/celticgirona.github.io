@@ -2,7 +2,7 @@
 <html lang="ca">
 <head>
     <meta charset="UTF-8">
-    
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WCNKQCHRR4"></script>
     <script>
@@ -12,12 +12,24 @@
 
      gtag('config', 'G-WCNKQCHRR4');
     </script>
-    
+
     <title>Cèltic Girona | Gaèlic Futbol Club</title>
     <meta name="description" content="Cèltic Girona | Gaèlic Futbol Club. El primer club de futbol gaèlic de la provincia de Girona i el tercer de Catalunya.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1b321c">
+    <link rel="canonical" href="https://www.celticgirona.cat/">
+    <link rel="icon" type="image/png" href="images/web/favicon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cèltic Girona | Gaèlic Futbol Club">
+    <meta property="og:description" content="El primer club de futbol gaèlic de la província de Girona i el tercer de Catalunya.">
+    <meta property="og:url" content="https://www.celticgirona.cat/">
+    <meta property="og:image" content="https://www.celticgirona.cat/images/web/compartir.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <script type="application/ld+json">
     {
@@ -28,1132 +40,475 @@
     "logo": "https://www.celticgirona.cat/logo.png"
     }
     </script>
-
 </head>
 <body>
-    <!-- Header i Navegació -->
+    <a class="skip" href="#qui-som" data-i18n="a11y.skip">Ves al contingut</a>
+
+    <!-- Capçalera i navegació -->
     <header class="header">
-        <div class="container">
-            <div class="logo">
-                <img src="images/logo.png" alt="Cèltic Girona Logo" class="logo-img">
-                <span>Cèltic Girona<br><small>Gaèlic Futbol Club</small></span>
-            </div>
-            <div class="lang-switcher">
-                <button class="lang-toggle" data-lang="ca" aria-label="Idioma Català">CAT</button>
-                <button class="lang-toggle" data-lang="en" aria-label="Idioma Anglès">EN</button>
-            </div>
-            <nav class="nav">
-                <button class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+        <div class="wrap header-in">
+            <a class="brand" href="#inicio">
+                <img src="images/web/logo.webp" alt="" width="42" height="56">
+                <span>Cèltic Girona<small>Gaèlic Futbol Club</small></span>
+            </a>
+            <nav class="nav" id="nav" aria-label="Menú principal">
                 <ul class="nav-list" id="navList">
                     <li><a href="#inicio" data-i18n="nav.inici">Inici</a></li>
                     <li><a href="#qui-som" data-i18n="nav.quiSom">Qui Som</a></li>
-                    <li><a href="#premsa" data-i18n="nav.premsa">Premsa & TV</a></li>
+                    <li><a href="#premsa" data-i18n="nav.premsa">Premsa &amp; TV</a></li>
                     <li><a href="#botiga" data-i18n="nav.botiga">Botiga</a></li>
                     <li><a href="#patrocinadors" data-i18n="nav.patrocinadors">Col·laboradors</a></li>
-                    <li><a href="sessions/index.html" data-i18n="nav.sessions">Prepara entrenaments</a></li>
+                    <li><a href="sessions/index.html" data-section="entrenaments" data-i18n="nav.sessions">Prepara entrenaments</a></li>
                     <li><a href="#juguem" data-i18n="nav.juguem">Juguem</a></li>
                     <li><a href="#enllacos" data-i18n="nav.enllacos">Enllaços</a></li>
                     <li><a href="#contacte" data-i18n="nav.contacte">Contacte</a></li>
                 </ul>
             </nav>
+            <div class="lang-switcher">
+                <button type="button" class="lang-toggle active" data-lang="ca" aria-label="Idioma Català" aria-pressed="true">CAT</button>
+                <button type="button" class="lang-toggle" data-lang="en" aria-label="Idioma Anglès" aria-pressed="false">EN</button>
+            </div>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false" aria-controls="navList"><span></span><span></span><span></span></button>
         </div>
     </header>
 
-    <!-- Secció Hero -->
+    <main>
+    <!-- Portada -->
     <section id="inicio" class="hero">
-        <div class="hero-background">
-            <img src="images/logo.png" alt="Cèltic Girona Logo Background" class="hero-logo-bg">
-        </div>
-        <div class="hero-content">
+        <div class="senyera" aria-hidden="true"></div>
+        <div class="wrap hero-in">
+            <div class="hero-text">
+                <h1>Cèltic Girona</h1>
+                <p data-i18n="hero.lead">El primer club de futbol gaèlic de la província de Girona i el tercer de Catalunya.</p>
+                <div class="actions">
+                    <a class="btn btn-gold" href="#soci" data-i18n="nav.soci">Fes-te soci</a>
+                    <a class="btn btn-line" href="#contacte" data-i18n="hero.contact">Contacta amb nosaltres</a>
+                </div>
+            </div>
+            <img class="crest" src="images/web/logo.webp" width="529" height="700" alt="Escut del Cèltic Girona" fetchpriority="high">
         </div>
     </section>
 
-    <!-- Secció Qui Som -->
-    <section id="qui-som" class="section qui-som">
-        <div class="container">
-            <h2 class="qui-som-title" data-i18n="quiSom.title">Benvingut/a</h2>
-            <div class="content-grid">
-                <div class="card">
-                    <div class="card-icon">
-                        <i class="fas fa-bullseye"></i>
-                    </div>
-                    <h3 data-i18n="quiSom.card1.title">Cèltic Girona</h3>
-                    <p data-i18n="quiSom.card1.text">El Cèltic Girona és el primer club de futbol gaèlic de la província de Girona i el tercer de Catalunya. El club reuneix jugadors i jugadores de diverses comarques, especialment estudiants de la Universitat de Girona, interessats a descobrir un esport diferent. Més que un simple equip, el Cèltic Girona vol ser un punt de trobada per a persones apassionades per l’esport i pel bon ambient. L’objectiu del club és créixer i competir contra equips en tornejos nacionals i internacionals de futbol gaèlic organitzats per Gaelic Games Europe.</p>
-                    </br>
-                    <br>
-                    <img src="images/ladies.jpg" alt="Cèltic Girona LGFA" style="width:100%; margin-top:15px; margin-bottom:15px;">
-                    <br>
-                    <img src="images/men.jpg" alt="Cèltic Girona GAA" style="width:100%; margin-top:15px; margin-bottom:15px;">
-                    <br>
-                    <img src="images/celtic_girona_certificat_gee.jpg" alt="Certificat Gaelic Games Europe" style="width:100%; margin-top:15px; margin-bottom:15px;">
-                </div>    
-
-                <div class="card">
-                    <div class="card-icon">
-                    <i class="fas fa-history"></i>
+    <!-- Qui som -->
+    <section id="qui-som" class="section">
+        <div class="wrap">
+            <div class="split intro">
+                <h2 data-i18n="quiSom.title">Hola! Som el Cèltic Girona</h2>
+                <div class="welcome">
+                    <p class="lead" data-i18n="quiSom.card1.text">Som el primer club de futbol gaèlic de la província de Girona i el tercer de Catalunya. Un club jove, nascut el 2025, amb moltes ganes de compartir un esport que aquí encara coneix poca gent.</p>
+                    <p data-i18n="quiSom.card1.people">Tenim equip femení i equip masculí. Venim de diverses comarques i molts estudiem a la Universitat de Girona. No cal que hagis jugat mai a futbol gaèlic: si tens curiositat per provar un esport diferent, aquí n’aprendràs jugant.</p>
+                    <p data-i18n="quiSom.card1.goal">Volem créixer i competir en els tornejos nacionals i internacionals de Gaelic Games Europe. Però som més que un equip: som un lloc on trobar-se, fer amistats i passar-ho bé, dins i fora del camp.</p>
+                    <a class="more" href="#contacte" data-i18n="quiSom.card1.visit">Vine a conèixer-nos</a>
                 </div>
-                <h3 data-i18n="quiSom.card2.title">Futbol Gaèlic</h3>
-                <p data-i18n="quiSom.card2.text">El futbol gaèlic és un esport d’equip originari d’Irlanda que combina elements del futbol i del rugbi. Es juga amb una pilota rodona que es pot xutar, portar amb les mans i passar als companys. Cada equip intenta marcar punts xutant la pilota entre els pals de la porteria de rugbi o per sobre del travesser. És l'esport nacional d’Irlanda i la seva versió moderna es va codificar al 1887 amb la fundació de la Gaelic Athletic Association (GAA). Aquesta organització va establir regles clares i va promoure el joc com a símbol de la cultura irlandesa.</p>
-                </br>
-                <iframe width="100%" height="215"
-                src="https://www.youtube.com/embed/PQqr19PSHFk?is=afX-1iHT82Kkx4VJ&autoplay=1&mute=1"
-                title="YouTube video player"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                allowfullscreen>
-                </iframe>
-                </br>
-                <br>   
-                <p data-i18n="quiSom.card2.stats">50.000 persones a la final femenina All-Ireland del 2017 a Dublín.</p>
-                <br>
-                <iframe width="100%" height="215"
-                src="https://www.youtube.com/embed/XE3Kad0G_X8?os=afX-1iHT8Kkx4VJ&autoplay=1&mute=1"
-                title="YouTube video player"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                allowfullscreen>
-                </iframe>
-                <br>
-                <br>
-                <br>
-                <h4 data-i18n="quiSom.rules.title">Normes Bàsiques</h4>
-                <br>
-                <p data-i18n="quiSom.rules.line1">1. Cada equip juga amb 9, 11, 13 o 15 jugadors, depenent de la competició i les dimensions del camp. A Irlanda sempre son equips de 15.</p>
-                <p data-i18n="quiSom.rules.line2">2. La pilota es pot jugar amb les mans i amb els peus, però no es pot llançar: s’ha de passar amb un cop de canell o xutar-la.</p>
-                <p data-i18n="quiSom.rules.line3">3. No es poden fer més de 4 passes seguits amb la pilota a les mans; després cal botar-la o fer un “solo” (deixar-la caure al peu i tornar-la a agafar).</p>
-                <p data-i18n="quiSom.rules.line4">4. No es pot agafar la pilota directament del terra amb les mans; s’ha de recollir amb el peu.</p>
-                <p data-i18n="quiSom.rules.line5">5. S’aconsegueix 1 punt quan la pilota passa per sobre del travesser, 2 punts si hi passa des de més de 40 metres, i 3 punts si entra a la porteria per sota del travesser.</p>
-                <p data-i18n="quiSom.rules.line6">6. El contacte físic és limitat: es pot disputar la pilota cos a cos, però no es permeten entrades dures, empentes perilloses o placatges.</p>
-                <p data-i18n="quiSom.rules.line7">7. No hi ha fora de joc, així que els jugadors es poden moure lliurement per tot el camp.</p>
-                <br>
-                <h4 data-i18n="quiSom.rules.fullRules">Regles Completes</h4>
-                <br>
-                <p data-i18n="quiSom.rules.downloadText">Pots descarregar el document oficial amb totes les regles del futbol gaèlic femení (2022) en català aquí:</p>
-                <br>
-                <a href="https://ladiesgaelic.ie/wp-content/uploads/2022/09/LGFA-Playing-Rules-2022_Catalan.pdf" target="_blank" class="sponsor-link"
-                       style="display:inline-block; padding:10px 15px; background:#0a7f3f; color:white; text-decoration:none; border-radius:5px;">
-                       Descarregar regles completes (PDF)
-                </a>
-                </div>
-               
-                <div class="card">
-                    <div class="card-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3 data-i18n="quiSom.card3.title">Comunitat i Valors</h3>
-                    <p data-i18n="quiSom.card3.text">Al Cèltic Girona creiem en l’esport com una manera de crear comunitat i connectar persones de diferents llocs i cultures. Promovem valors com el respecte, el treball en equip i el bon ambient dins i fora del camp. Volem ser un espai obert on tothom se senti benvingut, tingui o no experiència prèvia amb el futbol gaèlic. Junts fem créixer aquest esport a Girona i a tot Catalunya.</p>
-                    <br>
-                    <video controls width="100%">
-                    <source src="video/YouCut_20260312_075220676.mp4" type="video/mp4">
-                     El teu navegador no suporta el vídeo HTML5.
-                    </video>
-                   <br>
-                   <br>
-                   <h4 data-i18n="quiSom.card3.valuesTitle">Valors del Futbol Gaèlic</h4>
-                   <br>
-                     <p data-i18n="quiSom.values.point1">• És un esport amateur basat en la passió i el compromís. Els jugadors/es no cobren.</p>
-                     <p data-i18n="quiSom.values.point2">• Es fomenta el joc net i el respecte entre equips i aficions.</p>
-                     <p data-i18n="quiSom.values.point3">• Les aficions es barregen als estadis, sense rivalitats violentes.</p>
-                     <p data-i18n="quiSom.values.point4">• Els jugadors/es no porten el nom a la samarreta, prioritzant l’equip per sobre de l’individu.</p>
-                     <p data-i18n="quiSom.values.point5">• És un esport col·lectiu on el treball en equip és essencial.</p>
-                     <p data-i18n="quiSom.values.point6">• Promou la inclusió i la participació de tothom.</p>
-                     <p data-i18n="quiSom.values.point7">• Forta vinculació amb la comunitat local i les arrels culturals.</p>
-                </div>
+            </div>
+            <div class="teams">
+                <figure>
+                    <img src="images/web/ladies.webp" width="1200" height="900" loading="lazy" alt="Cèltic Girona LGFA">
+                    <figcaption data-i18n="quiSom.ladies">Equip femení (LGFA)</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/web/men.webp" width="1800" height="1359" loading="lazy" alt="Cèltic Girona GAA">
+                    <figcaption data-i18n="quiSom.men">Equip masculí (GAA)</figcaption>
+                </figure>
+                <figure class="cert">
+                    <a href="images/celtic_girona_certificat_gee.jpg" target="_blank" rel="noopener"><img src="images/web/certificat.webp" width="1200" height="848" loading="lazy" alt="Certificat Gaelic Games Europe"></a>
+                    <figcaption>
+                        <h3 data-i18n="quiSom.cert">Certificat de Gaelic Games Europe</h3>
+                        <p data-i18n="quiSom.cert.what">Aquest certificat acredita que, des del 29 d’octubre de 2025, som un club afiliat a Gaelic Games Europe i a les associacions internacionals d’esports gaèlics.</p>
+                        <p data-i18n="quiSom.cert.gge">Gaelic Games Europe és l’organisme que governa els esports gaèlics a Europa, sense comptar el Regne Unit ni Irlanda. Aplega més de 100 clubs de més de 20 països, repartits en cinc regions. Nosaltres formem part de la regió d’Ibèria.</p>
+                        <a class="more" href="https://gaelicgameseurope.com/about-us" target="_blank" rel="noopener" data-i18n="quiSom.cert.link">Coneix Gaelic Games Europe</a>
+                    </figcaption>
+                </figure>
             </div>
         </div>
     </section>
 
-    
-    <!-- Secció Premsa i Televisió -->
-    <section id="premsa" class="section premsa">
-        <div class="container">
-            <h2 data-i18n="premsa.title">Premsa, Radio i Televisió</h2>      
-        <div class="articles-grid">
-                <!-- PREMSA LOCAL -->
-            
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/hora_nova_2026.png" alt="Hora Nova">
-                    </div>
-                    <div class="article-meta">
-                        <span class="article-tag tag-below">Hora Nova  |  Març 2026</span>
-                    </div>
-                    <h3>La comarca impulsa el futbol gaèlic</h3>
-                    <a href="https://www.horanova.cat/noticia/264146/la-comarca-impulsa-el-futbol-gaelic/" target="_blank" class="read-more">Llegir article →</a>
-                </article>
-            
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/gge_celticgirona.PNG" alt="Gaelic Games Europe">
-                    </div>
-                    <span class="article-tag tag-below">Gaelic Games Europe | Febrer 2026</span>
-                    <h3>Cèltic Girona - Catalonian GAA community welcomes it's third club</h3>
-                    <a href="https://gaelicgameseurope.com/2026/02/12/new-club-celtic-girona-another-catalonian-gaa-joins-iberia-gaa/" target="_blank" class="read-more">Llegir article →</a>
-                </article>
+    <!-- Futbol gaèlic -->
+    <section id="futbol-gaelic" class="section green">
+        <div class="wrap">
+            <div class="split">
+                <div>
+                    <h2 data-i18n="quiSom.card2.title">Futbol Gaèlic</h2>
+                    <p data-i18n="quiSom.card2.text">El futbol gaèlic és un esport d’equip originari d’Irlanda que combina elements del futbol i del rugbi. Es juga amb una pilota rodona que es pot xutar, portar amb les mans i passar als companys. Cada equip intenta marcar punts xutant la pilota entre els pals de la porteria de rugbi o per sobre del travesser. És l'esport nacional d’Irlanda i la seva versió moderna es va codificar arran de la fundació de la Gaelic Athletic Association (GAA) al 1884. Aquesta organització va establir regles clares i va promoure el joc com a símbol de la cultura irlandesa.</p>
+                </div>
+                <!-- La porteria: com es puntua (norma 5) -->
+                <svg class="goal" viewBox="0 0 600 470" role="img" aria-labelledby="goalTitle">
+                    <title id="goalTitle" data-i18n="goal.title">Com es puntua en el futbol gaèlic</title>
+                    <path d="M0 400H600V470H0Z" fill="#1f7a45"/>
+                    <path d="M0 400H600" stroke="#fff" stroke-width="4"/>
+                    <path d="M172 262h256v138H172z" fill="#1b321c" opacity=".45"/>
+                    <path d="M172 262h256v138H172zM204 262v138M236 262v138M268 262v138M300 262v138M332 262v138M364 262v138M396 262v138M172 290h256M172 318h256M172 346h256M172 374h256" fill="none" stroke="#fff" stroke-width="1" opacity=".4"/>
+                    <path d="M172 20V400M428 20V400M172 262H428" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none"/>
+                    <path d="M70 440C110 250 190 150 262 118" fill="none" stroke="#f6b52c" stroke-width="4" stroke-dasharray="2 11" stroke-linecap="round"/>
+                    <path d="M592 440C596 170 480 40 345 62" fill="none" stroke="#f6b52c" stroke-width="4" stroke-dasharray="2 11" stroke-linecap="round"/>
+                    <g class="ball"><circle cx="268" cy="116" r="15"/><path d="M257 106q14 6 12 25M268 101q-2 14 15 16"/></g>
+                    <g class="ball"><circle cx="338" cy="64" r="15"/><path d="M327 54q14 6 12 25M338 49q-2 14 15 16"/></g>
+                    <g class="ball"><circle cx="236" cy="372" r="15"/><path d="M225 362q14 6 12 25M236 357q-2 14 15 16"/></g>
+                    <g class="pts">
+                        <text x="300" y="222" text-anchor="middle" data-i18n="goal.one">1 punt</text>
+                        <text x="300" y="344" text-anchor="middle" data-i18n="goal.three">3 punts</text>
+                        <text x="446" y="222" style="font-size:33px" data-i18n="goal.two">2 punts</text>
+                    </g>
+                    <g class="pts-s">
+                        <text x="300" y="245" text-anchor="middle" data-i18n="goal.oneNote">per sobre del travesser</text>
+                        <text x="446" y="245" style="font-size:19px" data-i18n="goal.twoNote">a més de 40 m</text>
+                    </g>
+                </svg>
+            </div>
 
-                <article class="article-card" data-category="tv">
-                    <div class="article-image">
-                        <video controls muted playsinline>
-                            <source src="video/videoplayback (1) (1) (1).mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <span class="article-tag tag-below">TV Girona | Gener 2026</span>
-                    <h3>Programa l'Entrevista - Entrevista al Cèltic Girona</h3>
-                    <a href="https://www.youtube.com/watch?v=YMSCdf6QDs0" target="_blank" class="read-more">Veure video →</a>
-                </article>
+            <div class="videos">
+                <!-- Per canviar un vídeo de YouTube, canvia l'identificador de data-yt i el de la imatge -->
+                <button type="button" class="yt" data-yt="PQqr19PSHFk">
+                    <img src="https://i.ytimg.com/vi/PQqr19PSHFk/hqdefault.jpg" alt="" loading="lazy">
+                    <span class="play" aria-hidden="true"></span><span class="yt-label" data-i18n="video.gaelic">Vídeo: el futbol gaèlic</span>
+                </button>
+                <div>
+                    <button type="button" class="yt" data-yt="XE3Kad0G_X8">
+                        <img src="https://i.ytimg.com/vi/XE3Kad0G_X8/hqdefault.jpg" alt="" loading="lazy">
+                        <span class="play" aria-hidden="true"></span><span class="yt-label" data-i18n="video.final">Vídeo: la final femenina</span>
+                    </button>
+                    <p class="caption" data-i18n="quiSom.card2.stats">50.000 persones a la final femenina All-Ireland del 2017 a Dublín.</p>
+                </div>
+            </div>
 
-                <article class="article-card" data-category="tv">
-                    <div class="article-image">
-                        <video controls muted playsinline>
-                            <source src="video/gironafm.mp4" type="video/mp4">
-                        </video>
+            <div class="split rules">
+                <div>
+                    <h3 data-i18n="quiSom.rules.title">Normes Bàsiques</h3>
+                    <div class="download">
+                        <h4 data-i18n="quiSom.rules.fullRules">Regles Completes</h4>
+                        <p data-i18n="quiSom.rules.downloadText">Pots descarregar el document oficial amb totes les regles del futbol gaèlic femení (2022) en català aquí:</p>
+                        <a class="btn btn-gold" href="https://ladiesgaelic.ie/wp-content/uploads/2022/09/LGFA-Playing-Rules-2022_Catalan.pdf" target="_blank" rel="noopener" data-i18n="quiSom.rules.button">Descarregar regles completes (PDF)</a>
                     </div>
-                    <span class="article-tag tag-below">Girona FM | Desembre 2025</span>
-                    <h3>Neix el Celtic Girona, el tercer club de futbol gaèlic de Catalunya </h3>
-                    <a href="https://www.gironafm.cat/news/neix-el-celtic-girona-el-tercer-club-de-futbol-gaelic-de-catalunya" class="read-more">Llegir article →</a>
-                </article>
-
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/celticgirona.png" alt="Diari de Girona 2025">
-                    </div>
-                    <span class="article-tag tag-below">Diari de Girona | Novembre 2025</span>
-                    <h3>Neix el Cèltic Girona, nou club de futbol gaèlic</h3>
-                    <a href="https://www.diaridegirona.cat/esports/2025/11/25/celtic-girona-nou-club-futbol-gaelic-124109489.html" class="read-more">Llegir article →</a>
-                </article>
-
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/emporda_europeus.png" alt="Empordà 2025">
-                    </div>
-                    <span class="article-tag tag-below">Diari Empordà | Agost 2025</span>
-                    <h3>El futbol gaèlic altempordanès passa per Europa mentre somia crear el primer club federat de la zona</h3>
-                    <a href="https://www.emporda.info/esports/2025/08/10/futbol-gaelic-altempordanes-passa-per-europa-somia-crear-primer-club-federat-zona-120232209.html" target="_blank" class="read-more">Llegir article →</a>
-                </article>
-
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/garrotxadigital.png" alt="Garrotxa Digital 2025">
-                    </div>
-                    <span class="article-tag tag-below">Garrotxa Digital | Maig 2025</span>
-                    <h3>La Garrotxa ha acollit una jornada de futbol gaèlic entre la Selecció Catalana i estudiants de la Universitat de Girona</h3>
-                    <a href="https://www.garrotxadigital.cat/noticia/252768/la-garrotxa-ha-acollit-una-jornada-de-futbol-gaelic-entre-la-seleccio-catalana-i-estudiant.html" class="read-more">Llegir article →</a>
-                </article>
-
-                <article class="article-card" data-category="tv">
-                    <div class="article-image">
-                        <video controls muted playsinline>
-                            <source src="video/olottv.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <span class="article-tag tag-below">Olot TV | Maig 2025</span>
-                    <h3>Programa La Banqueta - El futbol gaèlic arriba a la Garrotxa</h3>
-                     <a href="https://www.youtube.com/watch?v=HokA0ycc1U4" class="read-more">Veure video →</a>
-                </article>
-
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/diaridegirona.png" alt="Diari de Girona 2023">
-                    </div>
-                    <span class="article-tag tag-below">Diari de Girona | Gener 2024</span>
-                    <h3>El futbol gaèlic barreja quatre esports, és molt complet i el volem donar a conèixer a Girona</h3>
-                    <a href="https://www.diaridegirona.cat/esports/2024/01/06/xavi-arnau-futbol-gaelic-barreja-96575049.html" class="read-more">Llegir article →</a>
-                </article>
-                
-                <article class="article-card" data-category="tv">
-                    <div class="article-image">
-                        <video controls muted playsinline>
-                            <source src="video/videoplayback (2) (1) (1).mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <span class="article-tag tag-below">Esports 3 | Desembre 2023</span>
-                    <h3>Programa Onze - Futbol Gaèlic</h3>
-                    <a href="https://www.youtube.com/watch?v=WWAI0CmOEh0&feature=youtu.be" class="read-more">Veure video →</a>
-                </article>
-
-                <article class="article-card" data-category="tv">
-                    <div class="article-image">
-                        <video controls muted playsinline>
-                            <source src="https://estaticos-cdn.prensaiberica.es/epi/public/videoquality/2023/1120/09/video-quatre-esports-en-un-el-futbol-gaelic-dirlanda-sexhibeix-al-camp-del-llado-3.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <span class="article-tag tag-below">Diari Empordà | Novembre 2023</span>
-                    <h3>Quatre esports en un: el futbol gaèlic, d'Irlanda, s'exhibeix al camp del Lladó</h3>
-                    <a href="https://www.emporda.info/esports/2023/11/26/quatre-esports-futbol-gaelic-s-94878858.html" target="_blank" class="read-more">Llegir article →</a>
-                </article>
-
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/hora_nova_2021.jpg" alt="Hora Nova 2021">
-                    </div>
-                    <span class="article-tag tag-below">Diari Hora Nova | Novembre 2021</span>
-                    <h3>El futbol gaèlic arriba a la comarca</h3>
-                    <a href="https://www.horanova.cat/noticia/199581/el-futbol-gaelic-arriba-a-la-comarca.html" target="_blank" class="read-more">Llegir article →</a>
-                </article>
-
-                <article class="article-card" data-category="premsa">
-                    <div class="article-image">
-                        <img src="images/fosbury.png" alt="Fosbury 2021">                        
-                    </div>
-                    <span class="article-tag tag-below">Fosbury | Novembre 2021</span>
-                    <h3>El futbol gaèlic dona els primers passos a l'Empordà</h3>
-                    <a href="https://fosbury.cat/fosbudiary/el-futbol-gaelic-dona-els-primers-passos-a-lemporda/" class="read-more">Llegir article →</a>
-                </article>
-
+                </div>
+                <ol>
+                    <li data-i18n="quiSom.rules.line1">Cada equip juga amb 9, 11, 13 o 15 jugadors, depenent de la competició i les dimensions del camp. A Irlanda sempre son equips de 15.</li>
+                    <li data-i18n="quiSom.rules.line2">La pilota es pot jugar amb les mans i amb els peus, però no es pot llançar: s’ha de passar amb un cop de canell o xutar-la.</li>
+                    <li data-i18n="quiSom.rules.line3">No es poden fer més de 4 passes seguits amb la pilota a les mans; després cal botar-la o fer un “solo” (deixar-la caure al peu i tornar-la a agafar).</li>
+                    <li data-i18n="quiSom.rules.line4">No es pot agafar la pilota directament del terra amb les mans; s’ha de recollir amb el peu.</li>
+                    <li data-i18n="quiSom.rules.line5">S’aconsegueix 1 punt quan la pilota passa per sobre del travesser, 2 punts si hi passa des de més de 40 metres, i 3 punts si entra a la porteria per sota del travesser.</li>
+                    <li data-i18n="quiSom.rules.line6">El contacte físic és limitat: es pot disputar la pilota cos a cos, però no es permeten entrades dures, empentes perilloses o placatges.</li>
+                    <li data-i18n="quiSom.rules.line7">No hi ha fora de joc, així que els jugadors es poden moure lliurement per tot el camp.</li>
+                </ol>
             </div>
         </div>
     </section>
 
-   
-    <!-- Secció Botiga -->
-    <section id="botiga" class="section botiga">
-        <div class="container">
-            <h2 data-i18n="botiga.title" style="color:white;">Botiga Online</h2>
-            <p class="section-subtitle" data-i18n="botiga.subtitle" style="color: white;">Accedeix a la botiga oficial del Cèltic Girona</p>
-            <div class="botiga-container">
-                <div class="botiga-preview">
-                    <div class="product-item">
-                        <div class="product-image">
-                            <a href="https://www.mckeeversports.com/collections/celtic-girona/products/mckvr-celtic-girona-playing-jersey-adult-green" target="_blank" rel="noopener">
-                                <img src="images/samarreta_verda_masculina.png" alt="Samarreta Verda Masculina">
-                            </a>
-                        </div>
-                        <p data-i18n="botiga.productGreen">Samarreta Verda</p>
-                    </div>
-                    <div class="product-item">
-                        <div class="product-image">
-                            <a href="https://www.mckeeversports.com/collections/celtic-girona/products/mckvr-celtic-girona-playing-jersey-womens-red" target="_blank" rel="noopener">
-                                <img src="images/samarreta_vermella_femanina.png" alt="Samarreta Vermella Femenina">
-                            </a>
-                        </div>
-                        <p data-i18n="botiga.productRed">Samarreta Vermella</p>
-                    </div>
-                    <div class="product-item">
-                        <div class="product-image">
-                            <a href="https://www.mckeeversports.com/collections/celtic-girona/products/mckvr-celtic-girona-core-pro-cotton-hoodie-adult-black" target="_blank" rel="noopener">
-                                <img src="images/sudadera.png" alt="Dessuadora">
-                            </a>
-                        </div>
-                        <p data-i18n="botiga.productHoodie">Dessuadora</p>
-                    </div>
-                </div>
-                <div class="botiga-link">
-                    <a href="https://www.mckeeversports.com/collections/celtic-girona" target="_blank" class="btn btn-primary btn-large" data-i18n="botiga.enter">
-                        Entra a la botiga <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Secció Patrocinadors -->
-    <section id="patrocinadors" class="section patrocinadors">
-        <div class="container">
-            <h2 data-i18n="patrocinadors.title">Col·laboradors i patrocinadors</h2>
-            <style>
-                .patrocinadors h2 { color: #fff; }
-                .patrocinadors .group-title { color: rgba(255,255,255,0.9); margin-top: 28px; margin-bottom: 12px; font-size: 1.4em; }
-                .patrocinadors .sponsors-grid { display:flex; gap:24px; flex-wrap:wrap; margin-top:18px; }
-                .patrocinadors .sponsor-card { background: rgba(255,255,255,0.08); padding: 18px; border-radius: 14px; box-shadow: 0 2px 16px rgba(0,0,0,0.2); flex:1 1 240px; min-width:220px; color:#fff; position:relative; }
-                .patrocinadors .sponsor-card h3 { margin-top:0; }
-                .patrocinadors .sponsor-card h3.partner-title { color: rgba(255,255,255,0.9); }
-                .patrocinadors .sponsor-card p { color:rgba(255,255,255,0.9); line-height:1.5; }
-                .patrocinadors .sponsor-link { color:#2ecc71; font-weight:400; text-decoration:none; font-size:17px; opacity:0.85; display:inline-block; margin-top:10px; }
-                .patrocinadors .sponsor-link:hover { text-decoration:underline; color:#27ae60; opacity:1; }
-                .patrocinadors .sponsor-link { color:#2ecc71; font-weight:400; text-decoration:none; font-size:17px; opacity:0.85; display:inline-block; margin-top:10px; }
-                .patrocinadors .sponsor-link:hover { text-decoration:underline; color:#27ae60; opacity:1; }
-                .patrocinadors .invite-card { 
-                    margin-top:24px; 
-                    padding:24px; 
-                    background: linear-gradient(135deg, rgba(34, 197, 94, 0.25), rgba(34, 197, 94, 0.15));
-                    border-radius: 14px; 
-                    border: 2.5px solid var(--primary);
-                    box-shadow: 0 0 20px rgba(34, 197, 94, 0.3), inset 0 0 20px rgba(34, 197, 94, 0.1);
-                    animation: pulseGlow 2.5s ease-in-out infinite;
-                }
-                @keyframes pulseGlow {
-                    0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.3), inset 0 0 20px rgba(34, 197, 94, 0.1); }
-                    50% { box-shadow: 0 0 35px rgba(34, 197, 94, 0.5), inset 0 0 25px rgba(34, 197, 94, 0.2); }
-                }
-                .patrocinadors .invite-text { 
-                    color: #fff; 
-                    font-size:18px; 
-                    line-height:1.6; 
-                    font-weight:700; 
-                    margin:0 0 14px; 
-                }
-                .patrocinadors .invite-button { 
-                    background: linear-gradient(135deg, var(--primary), var(--secondary));
-                    color: #fff;
-                    padding:14px 28px; 
-                    border-radius:10px; 
-                    display:inline-block;
-                    font-weight: 700;
-                    font-size: 16px;
-                    border: none;
-                    transition: all 0.3s ease;
-                    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);
-                }
-                .patrocinadors .invite-button:hover { 
-                    transform: translateY(-2px) scale(1.05);
-                    box-shadow: 0 6px 25px rgba(34, 197, 94, 0.6);
-                    text-decoration: none;
-                }
-                .patrocinadors .sponsor-logo { float:left; margin-right:14px; }
-                .patrocinadors .sponsor-logo img { display:block; max-width:100px; filter: brightness(0) invert(1); }
-            </style>
-            <div class="group-title" data-i18n="patrocinadors.groupCollabs">Col·laboradors</div>
-            <div class="sponsors-grid">
-                <div class="sponsor-card">
-                    <a href="https://apps.udg.edu/MAU/esports/Client/Oferta/Detall/20714/" target="_blank" rel="noopener" class="sponsor-logo">
-                        <img src="images/udg_serveiesports.png" alt="Servei d'Esports UdG">
-                    </a>
-                    <h3 class="partner-title" data-i18n="patrocinadors.udg.title">Servei d'Esports de la Universitat de Girona</h3>
-                    <br>
-                    <p data-i18n="patrocinadors.udg.text">El Servei d’Esports de la Universitat de Girona promou la pràctica esportiva al campus i, des de 2023, ofereix sessions d’introducció al futbol gaèlic i entrenaments bisetmanals. En les sessions podràs conèixer les regles bàsiques i practicar-ne les tècniques fonamentals d’una manera activa, accessible i divertida. Per cada sessió que fas sumes 4 punts per convertir amb 1 ECTS (40 punts).</p>
-                    <a href="https://apps.udg.edu/MAU/esports/Client/Oferta/Detall/20714/" target="_blank" rel="noopener" class="sponsor-link" data-i18n="patrocinadors.udg.link">Inscriu-te a l'activitat</a>
-                </div>
-            </div>
-
-            <div class="group-title" data-i18n="patrocinadors.groupSponsors">Patrocinadors</div>
-            <div class="sponsors-grid">
-                <div class="sponsor-card">
-                    <a href="https://www.instagram.com/mckiernansgirona/" target="_blank" rel="noopener" class="sponsor-logo">
-                        <img src="images/mckiernans.png" alt="McKiernans">
-                    </a>
-                    <h3 class="partner-title" data-i18n="patrocinadors.mckiernans.title">McKiernans</h3>
-                    <br>
-                    <p data-i18n="patrocinadors.mckiernans.text">McKiernans és un pub irlandès a Girona on trobaràs ambient gaèlic, menjar tradicional i cervesa acompanyats de música en directe. És el punt de reunió ideal per a fans del futbol gaèlic que volen veure grans partits. A més, McKiernans és el nostre patrocinador oficial de les samarretes.</p>
-                    <a href="https://www.instagram.com/mckiernansgirona/" target="_blank" rel="noopener" class="sponsor-link" data-i18n="patrocinadors.mckiernans.link">Instagram McKiernans</a>
-                </div>             
-                
-                <div class="sponsor-card">
-                    <a href="https://www.mckeeversports.com/collections/celtic-girona" target="_blank" rel="noopener" class="sponsor-logo">
-                        <img src="images/mckeever.png" alt="McKeevers">
-                    </a>
-                    <h3 class="partner-title" data-i18n="patrocinadors.mckeevers.title">McKeevers</h3>
-                    <br>
-                    <p data-i18n="patrocinadors.mckeevers.text">McKeevers és la botiga d'esports que dissenya i comercialitza les equipacions del Cèltic Girona. Té els drets oficials per utilitzar el logo de la GAA, fabrica les equipacions a Irlanda i les samarretes estan fetes amb materials 100% reciclats, combinant qualitat i sostenibilitat.</p>
-                    <a href="https://www.mckeeversports.com/" target="_blank" rel="noopener" class="sponsor-link" data-i18n="patrocinadors.mckeevers.link">Web McKeevers</a>
-                </div>
-            </div>
-            
-          <div class="group-title" data-i18n="patrocinadors.groupNewPartners">Nous Socis i Col·laboradors</div>
-          <div class="sponsors-grid">
-                <div class="sponsor-card">
-                    <h3 class="partner-title" data-i18n="patrocinadors.joinProject.title">Uneix-te al projecte esportiu</h3>
-                    <br>
-                    <p data-i18n="patrocinadors.joinProject.text1">Fes-te soci del Cèltic Girona i forma part activa del creixement del club. Com a soci o sòcia, podràs participar a l’Assemblea General Anual i contribuir directament a ajudar l’equip a cobrir les despeses relacionades amb l’activitat.</p>
-
-                    <div style="margin: 0.75rem 0; padding: 0.8rem 0.95rem; background: rgba(255,255,255,0.12); border-left: 4px solid #e6c24a; border-radius: 8px;">
-                        <p style="margin: 0; font-weight: 700; color: #fff; line-height: 1.4;">Quota especial per a socis no jugadors i simpatitzants: només 5€ per a tota la temporada.</p>
-                    </div>
-                    <div class="invite-card" style="margin-top: 1rem;">
-                        <p class="invite-text">🍀 <strong>Per fer-te soci, fes clic a continuació i completa el formulari oficial.</strong></p>
-                        <a href="https://forms.gle/P5ijaykD1qvEVVtB9" target="_blank" rel="noopener" class="sponsor-link invite-button">✓ Fes-te soci aquí</a>
-                    </div>
-                    <br>
-                    <img src="images/membershipcard.png" alt="Targeta Soci" style="width:100%; margin-top:15px; margin-bottom:15px;">
-                    <br>
-                    <p style="margin: 0.6rem 0;">A més, el projecte esportiu també ajuda a que els jugadors del Cèltic Girona puguin ser seleccionats per la Selecció Catalana de Futbol Gaèlic i competir cada tres anys als GAA Euro Games i als GAA World Games.</p>
-
-                    <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; margin: 0.6rem 0 0.8rem;">
-                        <p style="margin: 0; line-height: 1.4;">El dia 24 de desembre celebrarem un sorteig entre tots els nous socis d’una capsa regal “Al pot petit hi ha la bona confitura” de Fent País.</p>
-                        <a href="https://fentpais.cat/producte/al-pot-petit-p2999?srsltid=AfmBOoqM1occ7iOO0s6RqRUcxxXz3YxlEmT-tvi705z200U3RBhNNPcu#graellaExperiencies" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center;">
-                            <img src="images/alpotpetit.png" alt="Capsa regal Al pot petit hi ha la bona confitura" style="max-width: 160px; width: 100%; border-radius: 8px; box-shadow: 0 5px 14px rgba(0,0,0,0.18);">
-                        </a>
-                    </div>
-
-                    <p data-i18n="patrocinadors.joinProject.text2" style="margin-top: 0.8rem;">Si representes una empresa o un col·lectiu i vols formar part d’aquest projecte esportiu, contacta’ns per descobrir com podem col·laborar junts. Oferim diferents opcions de col·laboració i ens podem adaptar a totes les necessitats per crear aliances que s’ajustin perfectament a la teva realitat.</p>
-                    <a href="mailto:communications.celticgirona.europe@gaa.ie" class="sponsor-link invite-button" data-i18n="patrocinadors.joinProject.link">Envia'ns un correu</a>
-            </div>
-
-        </div>
-    </section>
-
-     <!-- Secció Preguntes (Trivial) -->
-    <section id="juguem" class="section trivial">
-        <div class="container">
-            <h2 data-i18n="trivial.title" style="color:white;">Aprèn jugant al nostre trivial!</h2>
-            <style>
-                .qui-som-title {
-                    background: rgba(255,255,255,0.92);
-                    color: #145a32 !important;
-                    display: inline-block;
-                    padding: 10px 32px;
-                    border-radius: 14px;
-                    box-shadow: 0 2px 16px rgba(0,0,0,0.13);
-                    font-weight: bold;
-                    font-size: 2.2em;
-                    margin-bottom: 18px;
-                    position: relative;
-                    z-index: 2;
-                }
-            </style>
-            <style>
-                #question {
-                    font-size: 26px !important;
-                }
-                #answers {
-                    gap: 18px !important;
-                    margin-top: 18px !important;
-                }
-                .answer {
-                    padding: 22px 14px !important;
-                    font-size: 22px !important;
-                    border-radius: 12px !important;
-                    font-weight: bold;
-                    transition: transform 0.2s, box-shadow 0.2s;
-                    box-shadow: 0 2px 16px rgba(0,0,0,0.13);
-                }
-                .answer:hover {
-                    transform: scale(1.09);
-                    box-shadow: 0 6px 32px rgba(0,0,0,0.22);
-                }
-                .trivial-modern-input {
-                    padding: 14px 18px;
-                    border-radius: 8px;
-                    border: none;
-                    font-size: 18px;
-                    margin-bottom: 12px;
-                    background: #fff;
-                    color: #145a32;
-                    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-                    outline: none;
-                    transition: box-shadow 0.2s;
-                }
-                .trivial-modern-input:focus {
-                    box-shadow: 0 0 0 2px #2ecc71;
-                }
-                .trivial-modern-btn {
-                    padding: 14px 28px;
-                    border-radius: 8px;
-                    border: none;
-                    font-size: 18px;
-                    font-weight: bold;
-                    background: linear-gradient(90deg,#2ecc71,#27ae60);
-                    color: #fff;
-                    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
-                    cursor: pointer;
-                    margin: 8px 0;
-                    transition: background 0.2s, transform 0.2s;
-                }
-                .trivial-modern-btn:hover {
-                    background: linear-gradient(90deg,#27ae60,#2ecc71);
-                    transform: translateY(-2px) scale(1.04);
-                }
-                .trivial-modern-btn.secondary {
-                    background: linear-gradient(90deg,#f1c40f,#e67e22);
-                    color: #145a32;
-                }
-                .trivial-modern-btn.secondary:hover {
-                    background: linear-gradient(90deg,#e67e22,#f1c40f);
-                }
-            </style>
-            <div id="quiz-container" style="background:#145a32;padding:25px;border-radius:12px;max-width:800px;margin:auto;box-shadow:0 0 20px rgba(0,0,0,0.4);color:white;">
-                <div id="start">
-                    <input id="player" class="trivial-modern-input" placeholder="Nom" data-i18n="trivial.playerPlaceholder">
-                    <br>
-                    <button id="start-btn" class="trivial-modern-btn" onclick="startGame()" data-i18n="trivial.startButton">Començar el joc</button>
-                </div>
-                <div id="game" style="display:none">
-                    <div id="progress-bar" style="width:100%;background:#0b3d1b;border-radius:10px;overflow:hidden;margin-bottom:20px;">
-                        <div id="progress" style="height:15px;background:gold;width:0%"></div>
-                    </div>
-                    <div id="timer" style="color:gold;font-size:20px;">⏱ 30</div>
-                    <h2 id="question"></h2>
-                    <div id="answers" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;"></div>
-                    <div style="width:100%;display:flex;justify-content:center;margin-top:32px;margin-bottom:8px;">
-                        <button id="next" class="trivial-modern-btn secondary" style="display:none;min-width:180px;" data-i18n="trivial.nextButton">Següent</button>
-                    </div>
-                    <div id="result"></div>
-                    <button id="restart" class="trivial-modern-btn" style="display:none" data-i18n="trivial.restartButton">Tornar a jugar</button>
-                    <br>
-                    <div id="ranking-section" style="display:none;">
-                        <h3>🏆 Classificació top 3</h3>
-                        <table style="width:100%;margin-top:25px;border-collapse:collapse;">
-                            <thead>
-                                <tr>
-                                    <th style="color:gold;text-align:center;font-size:18px;font-weight:bold;" data-i18n="trivial.table.player">Jugador</th>
-                                    <th style="color:gold;text-align:center;font-size:18px;font-weight:bold;" data-i18n="trivial.table.score">Punts</th>
-                                    <th style="color:gold;text-align:center;font-size:18px;font-weight:bold;" data-i18n="trivial.table.time">Temps (s)</th>
-                                </tr>
-                            </thead>
-                            <tbody id="ranking"></tbody>
-                        </table>
-                    </div>
-                </div>
-            </div>
-            <canvas id="confetti" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;"></canvas>
-        </div>
-        <script>
-        // ...existing code from trivial3.html script...
-        let allQuestions=[
-        {q:"Quants jugadors té un equip de futbol gaèlic a Irlanda?",a:["11","13","15","17"],c:2},
-        {q:"Quants punts val un gol?",a:["1","2","3","4"],c:2},
-        {q:"Quants punts val sobrepassar el travesser des de més 40 metres?",a:["1","2","3","4"],c:1},
-        {q:"Quin moviment és portar la pilota al peu?",a:["Solo","Dribble","Bounce","Hand pass"],c:0},
-        {q:"Quina és la organització que gestiona els esports gaèlics?",a:["FIFA","UEFA","GAA","IRFU"],c:2},
-        {q:"Quina és la capacitat de l'estadi Croke Park, on es juguen les finals de futbol gaèlic a Irlanda?",a:["82.300","99.354","73.504","79.999"],c:0},
-        {q:"Quin any es va reconèixer el Cèltic Girona per la GGE?",a:["2023","2024","2025","2026"],c:2},
-        {q:"Quants passos es poden fer sense botar?",a:["4","6","8","10"],c:0},
-        {q:"Com es diu xutar deixant caure la pilota?",a:["Drop kick","Solo","Hand pass","Toe kick"],c:0},
-        {q:"Quin és la mida del camp de futbol gaèlic?",a:["Igual futbol","Una mica més gran","Molt més petit","Sala"],c:1},
-        {q:"Equip amb més campionats All-Ireland?",a:["Kerry","Dublin","Mayo","Cork"],c:0},
-        {q:"Pilota similar a quin esport?",a:["Rugbi","Futbol","Handbol","Bàsquet"],c:1},
-        {q:"De quin color és la primera equipació del Cèltic Girona?",a:["Blau","Vermell","Verd","Groc"],c:2},
-        {q:"De quin color és la segona equipació del Cèltic Girona?",a:["Blau","Vermell","Verd","Groc"],c:1},
-        {q:"Quin país va inventar el futbol gaèlic?",a:["Irlanda","Escòcia","Anglaterra","França"],c:0},
-        {q:"Quants clubs de futbol gaèlic hi ha a Catalunya?",a:["1","2","3","4"],c:2},
-        {q:"Quina part del cos es pot utilitzar per passar la pilota?",a:["Només mans","Només peus","Mans i peus","Només cap"],c:2},
-        {q:"Quin és el nom de la federació europea de futbol gaèlic?",a:["UEFA","GGE","FIFA","IRFU"],c:1},
-        {q:"Quin aspecte fa del futbol gaèlic un esport únic en els seus valors?",a:["Amateurisme dels jugadors","Foment de la comunitat local i inclusió social","Respecte a la tradicció, llengua i cultura irlandesa","Totes les respostes son correctes"],c:3},
-        {q:"On juga els partits el Cèltic Girona?",a:["Banyoles","Girona","Olot","Figueres"],c:2},
-        {q:"Quants jugadors irlandesos té actualment el Cèltic Girona?",a:["1","2","4","6"],c:0},
-        {q:"Quin és el format del marcador en futbol gaèlic?",a:["Només gols","Gols i punts","Només punts","Sets"],c:1},
-        {q:"Com es diu la competició principal entre comtats a Irlanda?",a:["Champions GAA","Gaelic Cup","All-Ireland Championship","Irish League"],c:2},
-        {q:"Quin tipus de contacte està permès?",a:["Empènyer amb mans","Càrrega amb espatlla","Entrades per darrere","Agafar la samarreta"],c:1},
-        {q:"Quin és el màxim de vegades seguides que pots botar la pilota?",a:["1","2","3","Il·limitades"],c:0},
-        {q:"Quantes parts té un partit?",a:["1","2","3","4"],c:1},
-        {q:"Què indica una targeta negra?",a:["Expulsió definitiva","Avís sense sanció","Punt per l'altre equip","Substitució temporal"],c:3},
-        {q:"Quin és el premi que rep el guanyador de l'All-Ireland?",a:["Sam Maguire Cup","Liam MacCarthy Cup","FA Cup","Webb Ellis Cup"],c:0},
-        {q:"Quants punts suma un marcador de 2-10?",a:["12","14","16","20"],c:2},
-        {q:"Quin és el límit de substitucions en competicions oficials a Irlanda?",a:["3","5","7","Il·limitats"],c:2},
-        {q:"Com es diu el llançament des de la línia de 45 metres?",a:["Free kick","Penalty","45","Long kick"],c:2},
-        {q:"Què passa si un defensor toca la pilota amb el peu dins l’àrea petita?",a:["Penal","Res","Punt rival","Saque de banda"],c:0},
-        {q:"Quin és el màxim de passos si combines bot i solo correctament?",a:["4","6","Il·limitats","10"],c:2},
-        {q:"Quina comarca no té representació al Cèltic Girona?",a:["La Selva","El Gironès","Baix Empordà","Alt Empordà"],c:2},
-        {q:"Quant dura cada part d’un partit sènior de futbol gaèlic?",a:["20 minuts","25 minuts","30 minuts","35 minuts"],c:2},
-        {q:"Quin és el color tradicional de Dublin?",a:["Verd","Blau","Vermell","Groc"],c:1},
-        {q:"Quina peça d’equipament és obligatòria?",a:["Genolleres","Casc","Protector bucal","Guants"],c:2},
-        {q:"Què passa si la pilota surt per la línia lateral?",a:["Corner","Saque de porteria","Throw-in","Free kick"],c:2},
-        {q:"Quins dia entrena el Cèltic Girona?",a:["Dilluns","Dimarts","Dijous","Divendres"],c:0},
-        {q:"Quina restricció té el porter en futbol gaèlic?",a:["Pot sortir sempre de l’àrea","Només pot tocar la pilota amb el peu","No pot fer hand pass dins l’àrea petita","Només pot xutar llarg"],c:2},
-        {q:"Quina d’aquestes accions és considerada falta?",a:["Càrrega amb espatlla","Agafar la samarreta","Bloqueig legal","Passada amb la mà"],c:1},
-        {q:"Una diferència clau en el futbol gaèlic femení és:",a:["La mida del camp","L’ús obligatori de protector bucal","El nombre de jugadores","La durada del partit"],c:1},
-        {q:"El nivell de contacte permès en futbol gaèlic femení és:",a:["Igual que el masculí","Més alt","Més limitat","Inexistent"],c:2},
-        {q:"Quina acció està permesa en el futbol gaèlic femení però no en el masculí?",a:["Fer hand pass","Xutar des de terra","Agafar la pilota directament del terra amb la mà","Fer solo"],c:2},
-        {q:"A quina ciutat va estrenar el Cèltic Girona la seva equipació?",a:["Girona","Barcelona","Madrid","Bilbao"],c:3},
-        {q:"Quin municipi gironí no ensenya el futbol gaèlic als seus alumnes de secondària?",a:["Girona","Sarrià de Ter","Figueres","Olot"],c:3},
-        {q:"Quin equip s'ha proclamat campió d'Europa el 2024 i 2025?",a:["Madrid","Barcelona","Amsterdam","Roma"],c:1},  
-        {q:"Quants clubs hi ha a la península ibèrica?",a:["18","22","26","30"],c:2},
-        {q:"On s'han jugat les finals de la península ibèrica els anys 2024 i 2025?",a:["Barcelona","Lisboa","Madrid","Salou"],c:3}, 
-        {q:"Quin objecte no apareix a l'escut del Cèltic Girona?",a:["Trèvol","Rosa","Pilota","Espiga"],c:1},
-        {q:"Quina és la distància de la línia de penal en futbol gaèlic?",a:["11 m","13 m","20 m","45 m"],c:1},
-        {q:"Què passa si un jugador fa dos bots consecutius sense solo?",a:["És legal","Falta tècnica","Targeta groga","Penal"],c:1},
-        {q:"Quina és la sanció per fer 'square ball' en atac?",a:["Penal","Free out per la defensa","Punt rival","Throw-in"],c:1},
-        {q:"Quin és el paper del 'sweeper'?",a:["Porter suplent","Defensor lliure sense marca fixa","Migcampista ofensiu","Àrbitre assistent"],c:1},
-        {q:"Què indica una targeta groga seguida d'una negra?",a:["Avís","Expulsió definitiva","Substitució temporal","Penal"],c:1},
-        {q:"Quant dura una exclusió per targeta negra?",a:["5 minuts","10 minuts","15 minuts","20 minuts"],c:1},
-        {q:"Què passa si la pilota toca el pal i surt fora sense passar per sobre?",a:["Gol","Punt","Res","Saque de porteria"],c:3},
-        {q:"Quina és la funció principal del mig centre?",a:["Defensar la porteria","Organitzar el joc i guanyar possessions","Fer només gols","Fer de porter"],c:1},
-        {q:"Quina és la sanció per 'charging' il·legal?",a:["Throw-in","Free kick","Penal directe","Punt rival"],c:1},
-        {q:"Quin tipus de xut és més utilitzat per punts llargs?",a:["Toe kick","Drop kick","Hand pass","Bounce"],c:1},
-        {q:"Quin és l'objectiu principal del joc?",a:["Fer més gols que punts","Fer més punts totals que l'oponent","Tenir més possessió","Fer només gols"],c:1},
-        {q:"Quin tipus de passada és més ràpida en joc?",a:["Hand pass","Kick pass","Bounce","Solo"],c:1},
-        {q:"Quin és el límit de substitucions en competicions internacionals GAA (Europa)?",a:["5","7","9","Il·limitats"],c:3},
-        {q:"Quin és el rol del porter en el joc modern?",a:["Només defensiu","Participa en la sortida de pilota","Només xuta llarg","No pot sortir"],c:1},
-        {q:"Quin és el principal risc de fer un solo mal executat?",a:["Pèrdua de pilota","Targeta","Penal","Gol rival"],c:0},
-        {q:"Quina acció pot fer el porter dins l’àrea gran?",a:["Agafar la pilota amb la mà del terra","Fer hand pass","Fer solo","Només xutar"],c:0},
-        {q:"Quin és el tipus de defensa més efectiva contra equips ràpids?",a:["Home a home","Defensa en zona","Pressing alt","Cap"],c:2},
-        {q:"Quin element és clau per puntuar des de lluny?",a:["Força","Precisió","Velocitat","Altura"],c:1},
-        {q:"Què penalitza l'àrbitre en un 'overcarrying'?",a:["Res","Free kick","Targeta negra","Penal"],c:1},
-        {q:"Quin és el rol dels half-backs?",a:["Només atacar","Defensar i iniciar joc","Fer gols","Fer de porter"],c:1},
-        {q:"Quina és la funció dels half-forwards?",a:["Només defensar","Crear joc ofensiu","Ser porters","Fer saques"],c:1},
-        {q:"En quin any es va fundar la GAA (Gaelic Athletic Association)?",a:["1875","1884","1890","1901"],c:1},
-        {q:"A quina ciutat es va fundar la GAA?",a:["Dublin","Cork","Thurles","Galway"],c:2},
-        {q:"Quin és l'estadi més gran d'Irlanda dedicat als esports gaèlics?",a:["Semple Stadium","Páirc Uí Chaoimh","Croke Park","Casement Park"],c:2},
-        {q:"Quin esdeveniment històric va tenir lloc a Croke Park el 1920?",a:["Final All-Ireland","Bloody Sunday","Fundació GAA","Primer partit internacional"],c:1},
-        {q:"Quin esport gaèlic es considera el més antic, precursor del futbol gaèlic?",a:["Hurling","Camogie","Rugbi","Handbol gaèlic"],c:0},
-        {q:"Quan es va jugar el primer All-Ireland Senior Football Championship?",a:["1887","1895","1902","1910"],c:0},
-        {q:"Quin comtat va guanyar el primer All-Ireland de futbol gaèlic?",a:["Dublin","Cork","Tipperary","Limerick"],c:2},
-        {q:"Quin trofeu es va introduir el 1928 per al campió All-Ireland?",a:["Liam MacCarthy Cup","Sam Maguire Cup","Tailteann Cup","O'Duffy Cup"],c:1},
-        {q:"Quin és el nom del trofeu del futbol gaèlic femení?",a:["Sam Maguire Cup","Brendan Martin Cup","Liam MacCarthy Cup","Tailteann Cup"],c:1},
-        {q:"Quin any es va crear oficialment el futbol gaèlic femení (LGFA)?",a:["1960","1974","1985","1990"],c:1},
-        {q:"Quin país fora d'Irlanda va tenir una gran expansió primerenca del futbol gaèlic?",a:["Espanya","Estats Units","Austràlia","França"],c:1},
-        {q:"Quin esport híbrid es juga entre Irlanda i Austràlia basat en el futbol gaèlic?",a:["AFL Cup","International Rules","Gaelic-Aussie League","Hybrid Football"],c:1},
-        {q:"Quina regla antiga prohibia als membres de la GAA practicar esports 'estrangers'?",a:["Rule 21","Rule 27","Rule 42","Rule 15"],c:1},
-        {q:"Quin any es va abolir la famosa 'Rule 27' (The Ban)?",a:["1965","1971","1985","1995"],c:1},
-        {q:"Quin any es va permetre jugar esports no gaèlics a Croke Park (Rule 42 relaxada)?",a:["1995","2001","2005","2007"],c:3},
-        {q:"Quina ciutat acull habitualment les finals del Campionat Europeu de Clubs?",a:["Dublin","Amsterdam","Brussel·les","París"],c:1},
-        {q:"Quin país europeu té més clubs de futbol gaèlic fora d'Irlanda?",a:["Espanya","França","Països Baixos","Alemanya"],c:0},
-        {q:"Quin any es va fundar GAA Europe?",a:["1999","2001","2004","2008"],c:1},
-        {q:"Quin format és habitual en els tornejos europeus de clubs?",a:["Lliga regular","Eliminatòries directes","7-a-side (7 contra 7)","11 contra 11"],c:2},
-        {q:"Quina ciutat espanyola va ser pionera en el desenvolupament del futbol gaèlic?",a:["Madrid","Barcelona","València","Sevilla"],c:1},
-        {q:"Quin és el principal repte del futbol gaèlic a Europa?",a:["Regles complexes","Manca d'àrbitres","Distàncies i logística entre clubs","Excés de jugadors"],c:2},
-        {q:"Quin país europeu destaca per l'alt nivell en competicions femenines?",a:["Espanya","Alemanya","França","Itàlia"],c:0},
-        {q:"Quin paper tenen els jugadors del Cèltic Girona dins la selecció catalana?",a:["Cap","Només suplents","Base important de l’equip","Només entrenadors"],c:2},
-        {q:"Quin és el principal camí per arribar a la selecció catalana?",a:["Convocatòria directa d’Irlanda","Jugar en clubs catalans com el Cèltic Girona","Inscripció lliure","Ser professional"],c:1},
-        {q:"Quin és un objectiu compartit entre el Cèltic Girona i la selecció catalana?",a:["Professionalitzar l’esport","Promoure el futbol gaèlic a Catalunya","Guanyar la Champions","Fitxar jugadors irlandesos"],c:1},
-        {q:"Quina és la relació entre clubs catalans i la selecció?",a:["No existeix","És indirecta","Els clubs són la base de la selecció","Només administrativa"],c:2},
-        {q:"Quina diferència principal hi ha entre jugar amb club i selecció?",a:["Cap","Durada del partit","Adaptació ràpida a equips nous","Regles diferents"],c:2},
-        {q:"Quin impacte té la selecció catalana en clubs com el Cèltic Girona?",a:["Cap","Redueix jugadors","Motiva i eleva el nivell competitiu","Canvia les regles"],c:2},          
-        {q:"Què passaria si el porter decideix anar a fer un cafè enmig del partit?",a:["Gol segur","Res, tot normal","El partit s’atura","Canvien de porter"],c:0},
-        {q:"Quin és el millor lloc per celebrar una victòria?",a:["Al vestidor","Al camp","Amb l’equip","Tots tres"],c:3},  
-        {q:"Què faria un jugador del Cèltic Girona si plou molt?",a:["Jugar igualment","Queixar-se","Marxar","Demanar paraigües"],c:0},
-        {q:"Què és més probable en un entrenament?",a:["Aprendre","Riure","Córrer","Tot això"],c:3},
-        {q:"Si la pilota parla, què diria?",a:["Xuta'm!","Passa'm!","Gol!","Tot això"],c:3},
-        {q:"Quin seria el crit més estrany d’un entrenador?",a:["Corre!","Xuta!","Fes una croqueta!","Passa-la!"],c:2},
-        {q:"Què faria un equip si tothom vol ser porter?",a:["Canvien posicions","Discuteixen","Riuen","Fan torns"],c:3},
-        {q:"A quina selecció no ha guanyat Catalunya en competició oficial?",a:["Alemanya","Itàlia","França","Cambotja"],c:2},    
-        {q:"Què va inspirar la creació del Cèltic Girona?",a:["El futbol americà","Experiències a Irlanda","El Barça","La FIFA"],c:1},
-        {q:"En quina fase es considera que està actualment el Cèltic Girona?",a:["Professional","Consolidat","Fase inicial","Desaparegut"],c:2},
-        {q:"D’on provenen molts jugadors del club?",a:["Barcelona ciutat","Alt Empordà","Madrid","València"],c:1}
-        ];
-
-        const questionTranslations = {
-            "Quants jugadors té un equip de futbol gaèlic a Irlanda?":"How many players does a Gaelic football team have in Ireland?",
-            "Quants punts val un gol?":"How many points is a goal worth?",
-            "Quants punts val sobrepassar el travesser des de més 40 metres?":"How many points is kicking the ball over the crossbar from more than 40 meters worth?",
-            "Quin moviment és portar la pilota al peu?":"Which move is carrying the ball at the foot?",
-            "Quina és la organització que gestiona els esports gaèlics?":"What organization governs Gaelic sports?",
-            "Quina és la capacitat de l'estadi Croke Park, on es juguen les finals de futbol gaèlic a Irlanda?":"What is the capacity of Croke Park stadium where Gaelic football finals are played in Ireland?",
-            "Quin any es va reconèixer el Cèltic Girona per la GGE?":"In what year was Celtic Girona recognized by GGE?",
-            "Quants passos es poden fer sense botar?":"How many steps can you take without bouncing the ball?",
-            "Com es diu xutar deixant caure la pilota?":"What is kicking the ball after dropping it called?",
-            "Quin és la mida del camp de futbol gaèlic?":"What is the size of a Gaelic football pitch?",
-            "Equip amb més campionats All-Ireland?":"Team with most All-Ireland championships?",
-            "Pilota similar a quin esport?":"The ball is similar to which sport?",
-            "De quin color és la primera equipació del Cèltic Girona?":"What is the color of Celtic Girona's first kit?",
-            "De quin color és la segona equipació del Cèltic Girona?":"What is the color of Celtic Girona's second kit?",
-            "Quin país va inventar el futbol gaèlic?":"Which country invented Gaelic football?",
-            "Quants clubs de futbol gaèlic hi ha a Catalunya?":"How many Gaelic football clubs are in Catalonia?",
-            "Quina part del cos es pot utilitzar per passar la pilota?":"What part of the body can be used to pass the ball?",
-            "Quin és el nom de la federació europea de futbol gaèlic?":"What is the name of the European Gaelic football federation?",
-            "Quin aspecte fa del futbol gaèlic un esport únic en els seus valors?":"What makes Gaelic football unique in its values?",
-            "On juga els partits el Cèltic Girona?":"Where does Celtic Girona play its matches?",
-            "Quants jugadors irlandesos té actualment el Cèltic Girona?":"How many Irish players does Celtic Girona currently have?",
-            "Quin és el format del marcador en futbol gaèlic?":"What is the scoring format in Gaelic football?",
-            "Com es diu la competició principal entre comtats a Irlanda?",a:["Champions GAA","Gaelic Cup","All-Ireland Championship","Irish League"],c:2},
-        {q:"Quin tipus de contacte està permès?",a:["Empènyer amb mans","Càrrega amb espatlla","Entrades per darrere","Agafar la samarreta"],c:1},
-        {q:"Quin és el màxim de vegades seguides que pots botar la pilota?",a:["1","2","3","Il·limitades"],c:0},
-        {q:"Quantes parts té un partit?",a:["1","2","3","4"],c:1},
-        {q:"Què indica una targeta negra?",a:["Expulsió definitiva","Avís sense sanció","Punt per l'altre equip","Substitució temporal"],c:3},
-        {q:"Quin és el premi que rep el guanyador de l'All-Ireland?",a:["Sam Maguire Cup","Liam MacCarthy Cup","FA Cup","Webb Ellis Cup"],c:0},
-        {q:"Quants punts suma un marcador de 2-10?",a:["12","14","16","20"],c:2},
-        {q:"Quin és el límit de substitucions en competicions oficials a Irlanda?",a:["3","5","7","Il·limitats"],c:2},
-        {q:"Com es diu el llançament des de la línia de 45 metres?",a:["Free kick","Penalty","45","Long kick"],c:2},
-        {q:"Què passa si un defensor toca la pilota amb el peu dins l’àrea petita?",a:["Penal","Res","Punt rival","Saque de banda"],c:0},
-        {q:"Quin és el màxim de passos si combines bot i solo correctament?",a:["4","6","Il·limitats","10"],c:2},
-        {q:"Quina comarca no té representació al Cèltic Girona?",a:["La Selva","El Gironès","Baix Empordà","Alt Empordà"],c:2},
-        {q:"Quant dura cada part d’un partit sènior de futbol gaèlic?",a:["20 minuts","25 minuts","30 minuts","35 minuts"],c:2},
-        {q:"Quin és el color tradicional de Dublin?",a:["Verd","Blau","Vermell","Groc"],c:1},
-        {q:"Quina peça d’equipament és obligatòria?",a:["Genolleres","Casc","Protector bucal","Guants"],c:2},
-        {q:"Què passa si la pilota surt per la línia lateral?",a:["Corner","Saque de porteria","Throw-in","Free kick"],c:2},
-        {q:"Quins dia entrena el Cèltic Girona?",a:["Dilluns","Dimarts","Dijous","Divendres"],c:0},
-        {q:"Quina restricció té el porter en futbol gaèlic?",a:["Pot sortir sempre de l’àrea","Només pot tocar la pilota amb el peu","No pot fer hand pass dins l’àrea petita","Només pot xutar llarg"],c:2},
-        {q:"Quina d’aquestes accions és considerada falta?",a:["Càrrega amb espatlla","Agafar la samarreta","Bloqueig legal","Passada amb la mà"],c:1},
-        {q:"Una diferència clau en el futbol gaèlic femení és:",a:["La mida del camp","L’ús obligatori de protector bucal","El nombre de jugadores","La durada del partit"],c:1},
-        {q:"El nivell de contacte permès en futbol gaèlic femení és:",a:["Igual que el masculí","Més alt","Més limitat","Inexistent"],c:2},
-        {q:"Quina acció està permesa en el futbol gaèlic femení però no en el masculí?",a:["Fer hand pass","Xutar des de terra","Agafar la pilota directament del terra amb la mà","Fer solo"],c:2},
-        {q:"A quina ciutat va estrenar el Cèltic Girona la seva equipació?",a:["Girona","Barcelona","Madrid","Bilbao"],c:3},
-        {q:"Quin municipi gironí no ensenya el futbol gaèlic als seus alumnes de secondària?",a:["Girona","Sarrià de Ter","Figueres","Olot"],c:3},
-        {q:"Quin equip s'ha proclamat campió d'Europa el 2024 i 2025?",a:["Madrid","Barcelona","Amsterdam","Roma"],c:1},  
-        {q:"Quants clubs hi ha a la península ibèrica?",a:["18","22","26","30"],c:2},
-        {q:"On s'han jugat les finals de la península ibèrica els anys 2024 i 2025?",a:["Barcelona","Lisboa","Madrid","Salou"],c:3}, 
-        {q:"Quin objecte no apareix a l'escut del Cèltic Girona?",a:["Trèvol","Rosa","Pilota","Espiga"],c:1},
-        {q:"Quina és la distància de la línia de penal en futbol gaèlic?",a:["11 m","13 m","20 m","45 m"],c:1},
-        {q:"Què passa si un jugador fa dos bots consecutius sense solo?",a:["És legal","Falta tècnica","Targeta groga","Penal"],c:1},
-        {q:"Quina és la sanció per fer 'square ball' en atac?",a:["Penal","Free out per la defensa","Punt rival","Throw-in"],c:1},
-        {q:"Quin és el paper del 'sweeper'?",a:["Porter suplent","Defensor lliure sense marca fixa","Migcampista ofensiu","Àrbitre assistent"],c:1},
-        {q:"Què indica una targeta groga seguida d'una negra?",a:["Avís","Expulsió definitiva","Substitució temporal","Penal"],c:1},
-        {q:"Quant dura una exclusió per targeta negra?",a:["5 minuts","10 minuts","15 minuts","20 minuts"],c:1},
-        {q:"Què passa si la pilota toca el pal i surt fora sense passar per sobre?",a:["Gol","Punt","Res","Saque de porteria"],c:3},
-        {q:"Quina és la funció principal del mig centre?",a:["Defensar la porteria","Organitzar el joc i guanyar possessions","Fer només gols","Fer de porter"],c:1},
-        {q:"Quina és la sanció per 'charging' il·legal?",a:["Throw-in","Free kick","Penal directe","Punt rival"],c:1},
-        {q:"Quin tipus de xut és més utilitzat per punts llargs?",a:["Toe kick","Drop kick","Hand pass","Bounce"],c:1},
-        {q:"Quin és l'objectiu principal del joc?",a:["Fer més gols que punts","Fer més punts totals que l'oponent","Tenir més possessió","Fer només gols"],c:1},
-        {q:"Quin tipus de passada és més ràpida en joc?",a:["Hand pass","Kick pass","Bounce","Solo"],c:1},
-        {q:"Quin és el límit de substitucions en competicions internacionals GAA (Europa)?",a:["5","7","9","Il·limitats"],c:3},
-        {q:"Quin és el rol del porter en el joc modern?",a:["Només defensiu","Participa en la sortida de pilota","Només xuta llarg","No pot sortir"],c:1},
-        {q:"Quin és el principal risc de fer un solo mal executat?",a:["Pèrdua de pilota","Targeta","Penal","Gol rival"],c:0},
-        {q:"Quina acció pot fer el porter dins l’àrea gran?",a:["Agafar la pilota amb la mà del terra","Fer hand pass","Fer solo","Només xutar"],c:0},
-        {q:"Quin és el tipus de defensa més efectiva contra equips ràpids?",a:["Home a home","Defensa en zona","Pressing alt","Cap"],c:2},
-        {q:"Quin element és clau per puntuar des de lluny?",a:["Força","Precisió","Velocitat","Altura"],c:1},
-        {q:"Què penalitza l'àrbitre en un 'overcarrying'?",a:["Res","Free kick","Targeta negra","Penal"],c:1},
-        {q:"Quin és el rol dels half-backs?",a:["Només atacar","Defensar i iniciar joc","Fer gols","Fer de porter"],c:1},
-        {q:"Quina és la funció dels half-forwards?",a:["Només defensar","Crear joc ofensiu","Ser porters","Fer saques"],c:1},
-        {q:"En quin any es va fundar la GAA (Gaelic Athletic Association)?",a:["1875","1884","1890","1901"],c:1},
-        {q:"A quina ciutat es va fundar la GAA?",a:["Dublin","Cork","Thurles","Galway"],c:2},
-        {q:"Quin és l'estadi més gran d'Irlanda dedicat als esports gaèlics?",a:["Semple Stadium","Páirc Uí Chaoimh","Croke Park","Casement Park"],c:2},
-        {q:"Quin esdeveniment històric va tenir lloc a Croke Park el 1920?",a:["Final All-Ireland","Bloody Sunday","Fundació GAA","Primer partit internacional"],c:1},
-        {q:"Quin esport gaèlic es considera el més antic, precursor del futbol gaèlic?",a:["Hurling","Camogie","Rugbi","Handbol gaèlic"],c:0},
-        {q:"Quan es va jugar el primer All-Ireland Senior Football Championship?",a:["1887","1895","1902","1910"],c:0},
-        {q:"Quin comtat va guanyar el primer All-Ireland de futbol gaèlic?",a:["Dublin","Cork","Tipperary","Limerick"],c:2},
-        {q:"Quin trofeu es va introduir el 1928 per al campió All-Ireland?",a:["Liam MacCarthy Cup","Sam Maguire Cup","Tailteann Cup","O'Duffy Cup"],c:1},
-        {q:"Quin és el nom del trofeu del futbol gaèlic femení?",a:["Sam Maguire Cup","Brendan Martin Cup","Liam MacCarthy Cup","Tailteann Cup"],c:1},
-        {q:"Quin any es va crear oficialment el futbol gaèlic femení (LGFA)?",a:["1960","1974","1985","1990"],c:1},
-        {q:"Quin país fora d'Irlanda va tenir una gran expansió primerenca del futbol gaèlic?",a:["Espanya","Estats Units","Austràlia","França"],c:1},
-        {q:"Quin esport híbrid es juga entre Irlanda i Austràlia basat en el futbol gaèlic?",a:["AFL Cup","International Rules","Gaelic-Aussie League","Hybrid Football"],c:1},
-        {q:"Quina regla antiga prohibia als membres de la GAA practicar esports 'estrangers'?",a:["Rule 21","Rule 27","Rule 42","Rule 15"],c:1},
-        {q:"Quin any es va abolir la famosa 'Rule 27' (The Ban)?",a:["1965","1971","1985","1995"],c:1},
-        {q:"Quin any es va permetre jugar esports no gaèlics a Croke Park (Rule 42 relaxada)?",a:["1995","2001","2005","2007"],c:3},
-        {q:"Quina ciutat acull habitualment les finals del Campionat Europeu de Clubs?",a:["Dublin","Amsterdam","Brussel·les","París"],c:1},
-        {q:"Quin país europeu té més clubs de futbol gaèlic fora d'Irlanda?",a:["Espanya","França","Països Baixos","Alemanya"],c:0},
-        {q:"Quin any es va fundar GAA Europe?",a:["1999","2001","2004","2008"],c:1},
-        {q:"Quin format és habitual en els tornejos europeus de clubs?",a:["Lliga regular","Eliminatòries directes","7-a-side (7 contra 7)","11 contra 11"],c:2},
-        {q:"Quina ciutat espanyola va ser pionera en el desenvolupament del futbol gaèlic?",a:["Madrid","Barcelona","València","Sevilla"],c:1},
-        {q:"Quin és el principal repte del futbol gaèlic a Europa?",a:["Regles complexes","Manca d'àrbitres","Distàncies i logística entre clubs","Excés de jugadors"],c:2},
-        {q:"Quin país europeu destaca per l'alt nivell en competicions femenines?",a:["Espanya","Alemanya","França","Itàlia"],c:0},
-        {q:"Quin paper tenen els jugadors del Cèltic Girona dins la selecció catalana?",a:["Cap","Només suplents","Base important de l’equip","Només entrenadors"],c:2},
-        {q:"Quin és el principal camí per arribar a la selecció catalana?",a:["Convocatòria directa d’Irlanda","Jugar en clubs catalans com el Cèltic Girona","Inscripció lliure","Ser professional"],c:1},
-        {q:"Quin és un objectiu compartit entre el Cèltic Girona i la selecció catalana?",a:["Professionalitzar l’esport","Promoure el futbol gaèlic a Catalunya","Guanyar la Champions","Fitxar jugadors irlandesos"],c:1},
-        {q:"Quina és la relació entre clubs catalans i la selecció?",a:["No existeix","És indirecta","Els clubs són la base de la selecció","Només administrativa"],c:2},
-        {q:"Quina diferència principal hi ha entre jugar amb club i selecció?",a:["Cap","Durada del partit","Adaptació ràpida a equips nous","Regles diferents"],c:2},
-        {q:"Quin impacte té la selecció catalana en clubs com el Cèltic Girona?",a:["Cap","Redueix jugadors","Motiva i eleva el nivell competitiu","Canvia les regles"],c:2},          
-        {q:"Què passaria si el porter decideix anar a fer un cafè enmig del partit?",a:["Gol segur","Res, tot normal","El partit s’atura","Canvien de porter"],c:0},
-        {q:"Quin és el millor lloc per celebrar una victòria?",a:["Al vestidor","Al camp","Amb l’equip","Tots tres"],c:3},  
-        {q:"Què faria un jugador del Cèltic Girona si plou molt?",a:["Jugar igualment","Queixar-se","Marxar","Demanar paraigües"],c:0},
-        {q:"Què és més probable en un entrenament?",a:["Aprendre","Riure","Córrer","Tot això"],c:3},
-        {q:"Si la pilota parla, què diria?",a:["Xuta'm!","Passa'm!","Gol!","Tot això"],c:3},
-        {q:"Quin seria el crit més estrany d’un entrenador?",a:["Corre!","Xuta!","Fes una croqueta!","Passa-la!"],c:2},
-        {q:"Què faria un equip si tothom vol ser porter?",a:["Canvien posicions","Discuteixen","Riuen","Fan torns"],c:3},
-        {q:"A quina selecció no ha guanyat Catalunya en competició oficial?",a:["Alemanya","Itàlia","França","Cambotja"],c:2},    
-        {q:"Què va inspirar la creació del Cèltic Girona?",a:["El futbol americà","Experiències a Irlanda","El Barça","La FIFA"],c:1},
-        {q:"En quina fase es considera que està actualment el Cèltic Girona?",a:["Professional","Consolidat","Fase inicial","Desaparegut"],c:2},
-        {q:"D’on provenen molts jugadors del club?",a:["Barcelona ciutat","Alt Empordà","Madrid","València"],c:1}
-        };
-
-        const answerTranslations = {
-            "11":"11","13":"13","15":"15","17":"17","1":"1","2":"2","3":"3","4":"4",
-            "Solo":"Solo","Dribble":"Dribble","Bounce":"Bounce","Hand pass":"Hand pass",
-            "FIFA":"FIFA","UEFA":"UEFA","GAA":"GAA","IRFU":"IRFU",
-            "82.300":"82,300","99.354":"99,354","73.504":"73,504","79.999":"79,999",
-            "Igual futbol":"Same as football","Una mica més gran":"A bit bigger","Molt més petit":"Much smaller","Sala":"Indoor",
-            "Kerry":"Kerry","Dublin":"Dublin","Mayo":"Mayo","Cork":"Cork",
-            "Rugbi":"Rugby","Futbol":"Soccer","Handbol":"Handball","Bàsquet":"Basketball",
-            "Blau":"Blue","Vermell":"Red","Verd":"Green","Groc":"Yellow",
-            "1":"1","2":"2","3":"3","4":"4","5":"5","6":"6","7":"7","8":"8","10":"10",
-            "Dilluns":"Monday","Dimarts":"Tuesday","Dijous":"Thursday","Divendres":"Friday",
-            "Càrrega amb espatlla":"Shoulder charge","Agafar la samarreta":"Shirt grab","Bloqueig legal":"Legal block","Passada amb la mà":"Hand pass",
-            "La Selva":"La Selva","El Gironès":"El Gironès","Baix Empordà":"Baix Empordà","Alt Empordà":"Alt Empordà",
-            "20 minuts":"20 minutes","25 minuts":"25 minutes","30 minuts":"30 minutes","35 minuts":"35 minutes",
-            "Goalkeeper":"Goalkeeper","Knee pads":"Knee pads","Helmet":"Helmet","Mouthguard":"Mouthguard","Gloves":"Gloves",
-            "Corner":"Corner","Saque de porteria":"Goal kick","Throw-in":"Throw-in","Free kick":"Free kick",
-            "Alemanya":"Germany","Itàlia":"Italy","França":"France","Cambotja":"Cambodia",
-            "Espanya":"Spain","Estats Units":"United States","Austràlia":"Australia","França":"France",
-            "Rule 21":"Rule 21","Rule 27":"Rule 27","Rule 42":"Rule 42","Croke Park":"Croke Park",
-            "Dublin":"Dublin","Amsterdam":"Amsterdam","Brussel·les":"Brussels","París":"Paris",
-            "Pagès":"Farming","Equivalent":"Equivalent",
-            "Expulsió definitiva":"Definitive expulsion","Avís sense sanció":"Warning with no sanction","Punt per l'altre equip":"Point for the other team","Substitució temporal":"Temporary substitution",
-            "És legal":"It's legal","Falta tècnica":"Technical foul","Pèrdua de pilota":"Turnover","Targeta":"Card","Gol rival":"Opponent goal",
-            "Força":"Power","Precisió":"Accuracy","Velocitat":"Speed","Altura":"Height",
-            "Il·limitats":"Unlimited","Il·limitades":"Unlimited","Res":"Nothing","Penal":"Penalty","Targeta Negra":"Black card","Targeta groga":"Yellow card","Trèvol":"Clover","Rosa":"Rose",
-            "Fer hand pass":"Do a hand pass","Fer solo":"Solo","Només kick":"Only kick","Cap":"None","Defensa en zona":"Zone defence"
-        };
-
-        function autoTranslateAnswer(text) {
-            const phraseMap = {
-                "Al camp": "At the field",
-                "Al vestidor": "In the locker room",
-                "Amb l\u2019equip": "With the team",
-                "El partit s\u2019atura": "The match stops",
-                "Aprendre": "Learn",
-                "Riure": "Laugh",
-                "Riuen": "They laugh",
-                "Girona": "Girona",
-                "Deixa\u2019m": "Let me",
-                "Il\u00b7limitats": "Unlimited",
-                "Res": "Nothing",
-                "Penal": "Penalty",
-                "Targeta": "Card",
-                "Targeta Negra": "Black card",
-                "Targeta groga": "Yellow card",
-                "P\u00e8rdua de pilota": "Turnover",
-                "Gol rival": "Opponent goal",
-                "For\u00e7a": "Power",
-                "Precis\u00f3": "Accuracy",
-                "Velocitat": "Speed",
-                "Altura": "Height",
-                "Fer hand pass": "Do a hand pass",
-                "Fer solo": "Solo",
-                "Nom\u00e9s kick": "Only kick",
-                "Cap": "None",
-                "Defensa en zona": "Zone defence",
-                "agafar": "catch",
-                "m\u00e0": "hand",
-                "terra": "ground"
-            };
-
-            if (phraseMap[text]) {
-                return phraseMap[text];
-            }
-
-            const tokenMap = {
-                "amb": "with",
-                "el": "the",
-                "la": "the",
-                "les": "the",
-                "als": "to the",
-                "per": "for",
-                "d\u2019": "of ",
-                "de": "of",
-                "del": "of the",
-                "i": "and",
-                "a": "to",
-                "jugador": "player",
-                "jugadors": "players",
-                "jugadores": "players",
-                "partit": "match",
-                "equip": "team",
-                "porteria": "goal",
-                "porta": "goal",
-                "pilota": "ball",
-                "tornar": "return",
-                "any": "year",
-                "quants": "how many",
-                "quins": "which",
-                "qui": "who",
-                "on": "where",
-                "com": "how",
-                "s\u00f3n": "are",
-                "perd": "lose",
-                "xutar": "kick",
-                "botar": "bounce",
-                "darrere": "behind",
-                "m\u00e9s": "more",
-                "molt": "much",
-                "petit": "small",
-                "groc": "yellow",
-                "verd": "green",
-                "vermell": "red",
-                "blau": "blue",
-                "punt": "point",
-                "punts": "points",
-                "temps": "time",
-                "set": "team",
-                "s\u00f3c": "am",
-                "abans": "before",
-                "despr\u00e9s": "after"
-            };
-
-            return text
-                .split(/(\s+|[.,!?;:\/\-\u2019\u2018']+)/)
-                .map(token => tokenMap[token.toLowerCase()] || token)
-                .join('');
-        }
-
-        let questions=[];
-            let startTime=0;
-            let endTime=0;
-        let current=0;
-        let score=0;
-        let timer;
-        let time=20;
-        let player="";
-        function shuffle(arr){return arr.sort(()=>Math.random()-0.5);}
-        function startGame(){
-            player=document.getElementById("player").value||"Jugador";
-            questions=shuffle([...allQuestions]).slice(0,10);
-            document.getElementById("start").style.display="none";
-            document.getElementById("game").style.display="block";
-            document.getElementById("ranking-section").style.display="none";
-            startTime=Date.now();
-            loadQ();
-        }
-        function loadQ(){
-            clearInterval(timer);
-            time=20;
-            document.getElementById("timer").innerText="⏱ "+time;
-            timer=setInterval(()=>{
-                time--;
-                document.getElementById("timer").innerText="⏱ "+time;
-                if(time<=0){
-                    clearInterval(timer);
-                    answer(-1);
-                }
-            },1000);
-            const lang = document.documentElement.lang === 'en' ? 'en' : 'ca';
-            let q=questions[current];
-            const displayedQuestion = lang === 'en' ? (questionTranslations[q.q] || q.q) : q.q;
-            document.getElementById("question").innerText=displayedQuestion;
-            let answers=document.getElementById("answers");
-            answers.innerHTML="";
-            q.a.forEach((txt,i)=>{
-                let b=document.createElement("button");
-                const displayedAnswer = lang === 'en' ? (answerTranslations[txt] || autoTranslateAnswer(txt) || txt) : txt;
-                b.innerText=displayedAnswer;
-                b.className="answer";
-                b.onclick=()=>answer(i);
-                answers.appendChild(b);
-            });
-            document.getElementById("progress").style.width=((current+1)/10*100)+"%";
-        }
-        function answer(i){clearInterval(timer);let q=questions[current];let btns=document.querySelectorAll(".answer");btns.forEach((b,idx)=>{b.disabled=true;if(idx===q.c) b.style.outline="4px solid white";if(idx===i && idx!==q.c) b.style.opacity="0.4";});if(i===q.c) score++;document.getElementById("next").style.display="inline-block";}
-        document.getElementById("next").onclick=()=>{current++;if(current<questions.length){loadQ();document.getElementById("next").style.display="none";}else finish();}
-        function medal(){if(score==10) return "🥇 Or";if(score>=7) return "🥈 Plata";if(score>=5) return "🥉 Bronze";return "👍";}
-        function getFunnyComment(){
-            const lang = document.documentElement.lang === 'en' ? 'en' : 'ca';
-            const comments = {
-                ca: {
-                    10: ["🍀 BRUTAL! Has demostrat ser un expert del futbol gaèlic!","🏆 Perfecte! Et necessitem al Cèltic Girona!"],
-                    9: ["😎 Gairebé perfecte! Una mica més i ho petes!","🎯 Excel·lent! Només has fallat una pregunta"],
-                    8: ["👏 Molt bé! Tens bones coneixences","✨ Fantàstic! Podriem fitxar-te!"],
-                    7: ["💪 Bona puntuació! Vas per bon camí","🌱 Vas millorant! Vols provar-ho un altre cop?"],
-                    6: ["🤔 No està malament, però pots fer més","📚 Potser encara necessites aprendre algunes coses"],
-                    5: ["😅 La meitat no està malament!","💭 Bé, almenys la meitat correctes!"],
-                    4: ["🤨 Potser el futbol gaèlic no és per a tu?","📖 Ups! Et recomanem tornar-ho a provar"],
-                    3: ["😬 Hm... necessites ajuda","🙈 Millor seria jugar que respondre preguntes"],
-                    2: ["😅 Dos punts? Vaja, vaja...","😳 Crec que has de practicar més!"],
-                    1: ["🤔 Només un punt? No és fàcil, veritat?","😅 Potser va millor la pràctica que la teoria!"],
-                    0: ["😬 Zero punts! Totalment a cegues, eh?","🤷 Bé, almenys ho has intentat!"]
-                },
-                en: {
-                    10: ["🍀 AMAZING! You are a Gaelic football expert!","🏆 Perfect! We need you at Celtic Girona!"],
-                    9: ["😎 Almost perfect! One more and you ace it!","🎯 Excellent! You missed only one question"],
-                    8: ["👏 Very good! You have strong knowledge","✨ Fantastic! We could sign you!"],
-                    7: ["💪 Nice score! You are on the right track","🌱 You are improving! Want to play again?"],
-                    6: ["🤔 Not bad, but you can do more","📚 Maybe you need to learn a bit more"],
-                    5: ["😅 Halfway there!","💭 Good, at least half are correct!"],
-                    4: ["🤨 Maybe Gaelic football is not your thing?","📖 Oops! We recommend trying again"],
-                    3: ["😬 Hmm... you need help","🙈 Better play than just answer questions"],
-                    2: ["😅 Two points? Wow, wow...","😳 I think you should practice more!"],
-                    1: ["🤔 Only one point? It's not easy, right?","😅 Practice beats theory!"],
-                    0: ["😬 Zero points! Totally clueless, huh?","🤷 Well, at least you tried!"]
-                }
-            };
-            const scoreComments = comments[lang][score] || comments[lang][0];
-            return scoreComments[Math.floor(Math.random() * scoreComments.length)];
-        }
-        function finish(){
-            const lang = document.documentElement.lang === 'en' ? 'en' : 'ca';
-            const finishedText = i18nData[lang]['trivial.finished'] || (lang==='en' ? 'Quiz finished!' : 'Quiz acabat!');
-            const scoreTextTemplate = i18nData[lang]['trivial.scoreTemplate'] || (lang==='en' ? '{player} scored {score}/10 points' : '{player} ha fet {score}/10 punts');
-            const scoreText = scoreTextTemplate.replace('{player}', player).replace('{score}', score);
-            document.getElementById("question").innerText = finishedText;
-            document.getElementById("answers").innerHTML="";
-            document.getElementById("result").innerHTML = `<div style='text-align:center;margin:0 0 20px 0;'><div style='font-size:24px;color:#fff;font-weight:normal;text-shadow:0 2px 12px #145a32;line-height:1.2;margin-bottom:2px;'>${getFunnyComment()}</div><div style='font-size:18px;color:#ffd700;'>${scoreText}</div></div>`;
-            endTime=Date.now();
-            saveScore();
-            loadRanking();
-            document.getElementById("ranking-section").style.display="block";
-            document.getElementById("next").style.display="none";
-        document.getElementById("restart").style.display="block";
-        document.getElementById("restart").style.margin="0 auto 30px auto";
-        }
-        function saveScore(){
-            let r=JSON.parse(localStorage.getItem("ranking"))||[];
-            let elapsed=Math.round((endTime-startTime)/1000);
-            r.push({n:player,s:score,t:elapsed});
-            r.sort((a,b)=>b.s-a.s||a.t-b.t);
-            r=r.slice(0,10);
-            localStorage.setItem("ranking",JSON.stringify(r));
-        }
-        function loadRanking(){let r=JSON.parse(localStorage.getItem("ranking"))||[];
-                let html="";
-                r.slice(0,3).forEach(p=>{
-                    html += `<tr>
-                        <td style='font-size:15px;color:#fff;font-weight:normal;text-align:center;'>${p.n}</td>
-                        <td style='font-size:15px;color:#ffd700;font-weight:normal;text-align:center;'>${p.s}</td>
-                        <td style='font-size:15px;color:#fff;font-weight:normal;text-align:center;'>${p.t??"-"}</td>
-                    </tr>`;
-                });
-                document.getElementById("ranking").innerHTML=html;
-        }
-        function confetti(){let canvas=document.getElementById("confetti");let ctx=canvas.getContext("2d");canvas.width=window.innerWidth;canvas.height=window.innerHeight;for(let i=0;i<150;i++){ctx.fillStyle=["gold","green","white"][Math.floor(Math.random()*3)];ctx.fillRect(Math.random()*canvas.width,Math.random()*canvas.height,5,10);}}
-        document.getElementById("restart").onclick=()=>location.reload();
-        </script>
-    </section>
-
-
-    <!-- Secció Contacte i Xarxes Socials -->
-            <!-- Secció Enllaços d'Interès -->
-        <section id="enllacos" class="section enllacos">
-            <div class="container">
-                <h2 data-i18n="enllacos.title">Enllaços d'Interès</h2>
-                <style>
-                    .enllacos-list {list-style:none;padding-left:0;font-size:18px;}
-                    .enllacos-list li {color:#fff;margin-bottom:14px;}
-                    .enllacos-list a {
-                        color:#2ecc71;
-                        font-weight:400;
-                        text-decoration:none;
-                        font-size:17px;
-                        opacity:0.85;
-                        font-family:inherit;
-                    }
-                    .enllacos-list a:hover {
-                        text-decoration:underline;
-                        color:#27ae60;
-                        opacity:1;
-                    }
-                    .enllacos .container h2 {
-                        color: #fff !important;
-                    }
-                </style>
-                <ul class="enllacos-list">
-                    <li><strong>Gaelic Athletic Association</strong><br><a href="https://www.gaa.ie" target="_blank">https://www.gaa.ie</a></li>
-                    <li><strong>Ladies Gaelic Football</strong><br><a href="http://www.ladiesgaelic.ie" target="_blank">http://www.ladiesgaelic.ie</a></li>
-                    <li><strong>Gaelic Games Europe</strong><br><a href="https://www.gaelicgameseurope.com" target="_blank">https://www.gaelicgameseurope.com</a></li>
-                    <li><strong>Gaelic Games Iberia</strong><br><a href="https://www.gaelicgamesiberia.es" target="_blank">https://www.gaelicgamesiberia.es</a></li>
-                    <li><strong>GAA Learning</strong><br><a href="https://learning.gaa.ie" target="_blank">https://learning.gaa.ie</a></li>
-                    <li><strong>Selecció Catalana Futbol Gaèlic</strong><br><a href="https://sites.google.com/view/gaelic-catalunya/inici?authuser=0" target="_blank">https://sites.google.com/view/gaelic-catalunya/inici?authuser=0</a></li>
-                    <li><strong>Asociación Galega de Fútbol Gaélico</strong><br><a href="https://gaelicogalego.gal" target="_blank">https://gaelicogalego.gal</a></li>
+    <!-- Comunitat i valors -->
+    <section id="valors" class="section">
+        <div class="wrap split values">
+            <video controls playsinline preload="none" poster="images/web/poster_club.jpg" width="1080" height="1080">
+                <source src="video/YouCut_20260312_075220676.mp4" type="video/mp4">
+                El teu navegador no suporta el vídeo HTML5.
+            </video>
+            <div>
+                <h2 data-i18n="quiSom.card3.title">Comunitat i Valors</h2>
+                <p data-i18n="quiSom.card3.text">Al Cèltic Girona creiem en l’esport com una manera de crear comunitat i connectar persones de diferents llocs i cultures. Promovem valors com el respecte, el treball en equip i el bon ambient dins i fora del camp. Volem ser un espai obert on tothom se senti benvingut, tingui o no experiència prèvia amb el futbol gaèlic. Junts fem créixer aquest esport a Girona i a tot Catalunya.</p>
+                <h3 data-i18n="quiSom.card3.valuesTitle">Valors del Futbol Gaèlic</h3>
+                <ul>
+                    <li data-i18n="quiSom.values.point1">És un esport amateur basat en la passió i el compromís. Els jugadors/es no cobren.</li>
+                    <li data-i18n="quiSom.values.point2">Es fomenta el joc net i el respecte entre equips i aficions.</li>
+                    <li data-i18n="quiSom.values.point3">Les aficions es barregen als estadis, sense rivalitats violentes.</li>
+                    <li data-i18n="quiSom.values.point4">Els jugadors/es no porten el nom a la samarreta, prioritzant l’equip per sobre de l’individu.</li>
+                    <li data-i18n="quiSom.values.point5">És un esport col·lectiu on el treball en equip és essencial.</li>
+                    <li data-i18n="quiSom.values.point6">Promou la inclusió i la participació de tothom.</li>
+                    <li data-i18n="quiSom.values.point7">Forta vinculació amb la comunitat local i les arrels culturals.</li>
                 </ul>
             </div>
-        </section>
-    <section id="contacte" class="section contacte">
-        <div class="container">
+        </div>
+    </section>
+
+    <!-- Premsa, ràdio i televisió -->
+    <section id="premsa" class="section tint">
+        <div class="wrap">
+            <div class="head">
+                <h2 data-i18n="premsa.title">Premsa, Radio i Televisió</h2>
+                <div class="press-filters" role="group" aria-label="Filtre">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="premsa.all">Tot</button>
+                    <button type="button" class="filter-btn" data-filter="premsa" aria-pressed="false" data-i18n="premsa.press">Premsa</button>
+                    <button type="button" class="filter-btn" data-filter="tv" aria-pressed="false" data-i18n="premsa.tv">Ràdio i televisió</button>
+                </div>
+            </div>
+            <!-- Per afegir una notícia, copia un <article> sencer i posa'l al principi. data-en és el text en anglès. -->
+            <div class="articles-grid">
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/hora_nova_2026.webp" loading="lazy" alt="Hora Nova"></div>
+                    <p class="article-tag"><strong>Hora Nova</strong> <span data-en="March 2026">Març 2026</span></p>
+                    <h3 data-en="The county promotes Gaelic football">La comarca impulsa el futbol gaèlic</h3>
+                    <a href="https://www.horanova.cat/noticia/264146/la-comarca-impulsa-el-futbol-gaelic/" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/gge.webp" loading="lazy" alt="Gaelic Games Europe"></div>
+                    <p class="article-tag"><strong>Gaelic Games Europe</strong> <span data-en="February 2026">Febrer 2026</span></p>
+                    <h3 data-en="Celtic Girona - Catalonian GAA community welcomes its third club">Cèltic Girona - Catalonian GAA community welcomes it's third club</h3>
+                    <a href="https://gaelicgameseurope.com/2026/02/12/new-club-celtic-girona-another-catalonian-gaa-joins-iberia-gaa/" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="tv">
+                    <div class="article-image"><video controls muted playsinline preload="none" poster="images/web/poster_tvgirona.jpg"><source src="video/videoplayback%20(1)%20(1)%20(1).mp4" type="video/mp4"></video></div>
+                    <p class="article-tag"><strong>TV Girona</strong> <span data-en="January 2026">Gener 2026</span></p>
+                    <h3 data-en="TV Girona - Interview with Celtic Girona">Programa l'Entrevista - Entrevista al Cèltic Girona</h3>
+                    <a href="https://www.youtube.com/watch?v=YMSCdf6QDs0" target="_blank" rel="noopener" class="more" data-i18n="premsa.watchVideo">Veure video</a>
+                </article>
+
+                <article class="article-card" data-category="tv">
+                    <div class="article-image"><video controls muted playsinline preload="none" poster="images/web/poster_gironafm.jpg"><source src="video/gironafm.mp4" type="video/mp4"></video></div>
+                    <p class="article-tag"><strong>Girona FM</strong> <span data-en="December 2025">Desembre 2025</span></p>
+                    <h3 data-en="Celtic Girona is born, the third Gaelic football club in Catalonia">Neix el Celtic Girona, el tercer club de futbol gaèlic de Catalunya</h3>
+                    <a href="https://www.gironafm.cat/news/neix-el-celtic-girona-el-tercer-club-de-futbol-gaelic-de-catalunya" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/diari_2025.webp" loading="lazy" alt="Diari de Girona 2025"></div>
+                    <p class="article-tag"><strong>Diari de Girona</strong> <span data-en="November 2025">Novembre 2025</span></p>
+                    <h3 data-en="Celtic Girona is born, the third Gaelic football club in Catalonia">Neix el Cèltic Girona, nou club de futbol gaèlic</h3>
+                    <a href="https://www.diaridegirona.cat/esports/2025/11/25/celtic-girona-nou-club-futbol-gaelic-124109489.html" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/emporda_2025.webp" loading="lazy" alt="Empordà 2025"></div>
+                    <p class="article-tag"><strong>Diari Empordà</strong> <span data-en="August 2025">Agost 2025</span></p>
+                    <h3 data-en="Alt Empordà Gaelic football goes through Europe while dreaming of creating the first federated club in the area">El futbol gaèlic altempordanès passa per Europa mentre somia crear el primer club federat de la zona</h3>
+                    <a href="https://www.emporda.info/esports/2025/08/10/futbol-gaelic-altempordanes-passa-per-europa-somia-crear-primer-club-federat-zona-120232209.html" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/garrotxa.webp" loading="lazy" alt="Garrotxa Digital 2025"></div>
+                    <p class="article-tag"><strong>Garrotxa Digital</strong> <span data-en="May 2025">Maig 2025</span></p>
+                    <h3 data-en="Garrotxa hosted a Gaelic football day between the Catalan team and University of Girona students">La Garrotxa ha acollit una jornada de futbol gaèlic entre la Selecció Catalana i estudiants de la Universitat de Girona</h3>
+                    <a href="https://www.garrotxadigital.cat/noticia/252768/la-garrotxa-ha-acollit-una-jornada-de-futbol-gaelic-entre-la-seleccio-catalana-i-estudiant.html" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="tv">
+                    <div class="article-image"><video controls muted playsinline preload="none" poster="images/web/poster_olottv.jpg"><source src="video/olottv.mp4" type="video/mp4"></video></div>
+                    <p class="article-tag"><strong>Olot TV</strong> <span data-en="May 2025">Maig 2025</span></p>
+                    <h3 data-en="La Banqueta Program - Gaelic football arrives in Garrotxa">Programa La Banqueta - El futbol gaèlic arriba a la Garrotxa</h3>
+                    <a href="https://www.youtube.com/watch?v=HokA0ycc1U4" target="_blank" rel="noopener" class="more" data-i18n="premsa.watchVideo">Veure video</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/diari_2024.webp" loading="lazy" alt="Diari de Girona 2023"></div>
+                    <p class="article-tag"><strong>Diari de Girona</strong> <span data-en="January 2024">Gener 2024</span></p>
+                    <h3 data-en="Gaelic football mixes four sports, is very complete and we want to make it known in Girona">El futbol gaèlic barreja quatre esports, és molt complet i el volem donar a conèixer a Girona</h3>
+                    <a href="https://www.diaridegirona.cat/esports/2024/01/06/xavi-arnau-futbol-gaelic-barreja-96575049.html" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="tv">
+                    <div class="article-image"><video controls muted playsinline preload="none" poster="images/web/poster_esports3.jpg"><source src="video/videoplayback%20(2)%20(1)%20(1).mp4" type="video/mp4"></video></div>
+                    <p class="article-tag"><strong>Esports 3</strong> <span data-en="December 2023">Desembre 2023</span></p>
+                    <h3 data-en="Programa Onze - Gaelic Football">Programa Onze - Futbol Gaèlic</h3>
+                    <a href="https://www.youtube.com/watch?v=WWAI0CmOEh0&feature=youtu.be" target="_blank" rel="noopener" class="more" data-i18n="premsa.watchVideo">Veure video</a>
+                </article>
+
+                <article class="article-card" data-category="tv">
+                    <div class="article-image"><video controls muted playsinline preload="metadata"><source src="https://estaticos-cdn.prensaiberica.es/epi/public/videoquality/2023/1120/09/video-quatre-esports-en-un-el-futbol-gaelic-dirlanda-sexhibeix-al-camp-del-llado-3.mp4#t=2" type="video/mp4"></video></div>
+                    <p class="article-tag"><strong>Diari Empordà</strong> <span data-en="November 2023">Novembre 2023</span></p>
+                    <h3 data-en="Four sports in one: Gaelic football from Ireland performs at Lladó field">Quatre esports en un: el futbol gaèlic, d'Irlanda, s'exhibeix al camp del Lladó</h3>
+                    <a href="https://www.emporda.info/esports/2023/11/26/quatre-esports-futbol-gaelic-s-94878858.html" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/hora_nova_2021.webp" loading="lazy" alt="Hora Nova 2021"></div>
+                    <p class="article-tag"><strong>Diari Hora Nova</strong> <span data-en="November 2021">Novembre 2021</span></p>
+                    <h3 data-en="Gaelic football arrives in the region">El futbol gaèlic arriba a la comarca</h3>
+                    <a href="https://www.horanova.cat/noticia/199581/el-futbol-gaelic-arriba-a-la-comarca.html" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+
+                <article class="article-card" data-category="premsa">
+                    <div class="article-image"><img src="images/web/fosbury.webp" loading="lazy" alt="Fosbury 2021"></div>
+                    <p class="article-tag"><strong>Fosbury</strong> <span data-en="November 2021">Novembre 2021</span></p>
+                    <h3 data-en="Gaelic football takes its first steps in Empordà">El futbol gaèlic dona els primers passos a l'Empordà</h3>
+                    <a href="https://fosbury.cat/fosbudiary/el-futbol-gaelic-dona-els-primers-passos-a-lemporda/" target="_blank" rel="noopener" class="more" data-i18n="premsa.readArticle">Llegir article</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botiga -->
+    <section id="botiga" class="section">
+        <div class="wrap">
+            <div class="head">
+                <div>
+                    <h2 data-i18n="botiga.title">Botiga Online</h2>
+                    <p data-i18n="botiga.subtitle">Accedeix a la botiga oficial del Cèltic Girona</p>
+                </div>
+                <a href="https://www.mckeeversports.com/collections/celtic-girona" target="_blank" rel="noopener" class="btn btn-green" data-i18n="botiga.enter">Entra a la botiga</a>
+            </div>
+            <div class="products">
+                <a href="https://www.mckeeversports.com/collections/celtic-girona/products/mckvr-celtic-girona-playing-jersey-adult-green" target="_blank" rel="noopener">
+                    <img src="images/web/samarreta_verda.webp" width="719" height="836" loading="lazy" alt="Samarreta Verda Masculina">
+                    <span data-i18n="botiga.productGreen">Samarreta Verda</span>
+                </a>
+                <a href="https://www.mckeeversports.com/collections/celtic-girona/products/mckvr-celtic-girona-playing-jersey-womens-red" target="_blank" rel="noopener">
+                    <img src="images/web/samarreta_vermella.webp" width="700" height="857" loading="lazy" alt="Samarreta Vermella Femenina">
+                    <span data-i18n="botiga.productRed">Samarreta Vermella</span>
+                </a>
+                <a href="https://www.mckeeversports.com/collections/celtic-girona/products/mckvr-celtic-girona-core-pro-cotton-hoodie-adult-black" target="_blank" rel="noopener">
+                    <img src="images/web/dessuadora.webp" width="760" height="830" loading="lazy" alt="Dessuadora">
+                    <span data-i18n="botiga.productHoodie">Dessuadora</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Col·laboradors i patrocinadors -->
+    <section id="patrocinadors" class="section tint">
+        <div class="wrap">
+            <h2 data-i18n="patrocinadors.title">Col·laboradors i patrocinadors</h2>
+            <div class="sponsors">
+                <div>
+                    <h3 class="group" data-i18n="patrocinadors.groupCollabs">Col·laboradors</h3>
+                    <article class="sponsor">
+                        <a class="sponsor-logo" href="https://apps.udg.edu/MAU/esports/Client/Oferta/Detall/20714/" target="_blank" rel="noopener"><img src="images/udg_serveiesports.png" loading="lazy" alt="Servei d'Esports UdG"></a>
+                        <h4 data-i18n="patrocinadors.udg.title">Servei d'Esports de la Universitat de Girona</h4>
+                        <p data-i18n="patrocinadors.udg.text">El Servei d’Esports de la Universitat de Girona promou la pràctica esportiva al campus i, des de 2023, ofereix sessions d’introducció al futbol gaèlic i entrenaments bisetmanals. En les sessions podràs conèixer les regles bàsiques i practicar-ne les tècniques fonamentals d’una manera activa, accessible i divertida. Per cada sessió que fas sumes 4 punts per convertir amb 1 ECTS (40 punts).</p>
+                        <a class="more" href="https://apps.udg.edu/MAU/esports/Client/Oferta/Detall/20714/" target="_blank" rel="noopener" data-i18n="patrocinadors.udg.link">Inscriu-te a l'activitat</a>
+                    </article>
+                </div>
+                <div class="two">
+                    <h3 class="group" data-i18n="patrocinadors.groupSponsors">Patrocinadors</h3>
+                    <article class="sponsor">
+                        <a class="sponsor-logo" href="https://www.instagram.com/mckiernansgirona/" target="_blank" rel="noopener"><img src="images/mckiernans.png" loading="lazy" alt="McKiernans"></a>
+                        <h4 data-i18n="patrocinadors.mckiernans.title">McKiernans</h4>
+                        <p data-i18n="patrocinadors.mckiernans.text">McKiernans és un pub irlandès a Girona on trobaràs ambient gaèlic, menjar tradicional i cervesa acompanyats de música en directe. És el punt de reunió ideal per a fans del futbol gaèlic que volen veure grans partits. A més, McKiernans és el nostre patrocinador oficial de les samarretes.</p>
+                        <a class="more" href="https://www.instagram.com/mckiernansgirona/" target="_blank" rel="noopener" data-i18n="patrocinadors.mckiernans.link">Instagram McKiernans</a>
+                    </article>
+                    <article class="sponsor">
+                        <a class="sponsor-logo" href="https://www.mckeeversports.com/collections/celtic-girona" target="_blank" rel="noopener"><img src="images/mckeever.png" loading="lazy" alt="McKeevers"></a>
+                        <h4 data-i18n="patrocinadors.mckeevers.title">McKeevers</h4>
+                        <p data-i18n="patrocinadors.mckeevers.text">McKeevers és la botiga d'esports que dissenya i comercialitza les equipacions del Cèltic Girona. Té els drets oficials per utilitzar el logo de la GAA, fabrica les equipacions a Irlanda i les samarretes estan fetes amb materials 100% reciclats, combinant qualitat i sostenibilitat.</p>
+                        <a class="more" href="https://www.mckeeversports.com/" target="_blank" rel="noopener" data-i18n="patrocinadors.mckeevers.link">Web McKeevers</a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nous socis i col·laboradors -->
+    <section id="soci" class="section red">
+        <div class="wrap">
+            <p class="group" data-i18n="patrocinadors.groupNewPartners">Nous Socis i Col·laboradors</p>
+            <div class="split member">
+                <div>
+                    <h2 data-i18n="patrocinadors.joinProject.title">Uneix-te al projecte esportiu</h2>
+                    <p data-i18n="patrocinadors.joinProject.text1">Fes-te soci del Cèltic Girona i forma part activa del creixement del club. Com a soci o sòcia, podràs participar a l’Assemblea General Anual i contribuir directament a ajudar l’equip a cobrir les despeses relacionades amb l’activitat.</p>
+                    <p class="quota" data-i18n="soci.quota">Quota especial per a socis no jugadors i simpatitzants: només 5€ per a tota la temporada.</p>
+                    <p data-i18n="soci.form">Per fer-te soci, fes clic a continuació i completa el formulari oficial.</p>
+                    <a class="btn btn-gold" href="https://forms.gle/P5ijaykD1qvEVVtB9" target="_blank" rel="noopener" data-i18n="soci.button">Fes-te soci aquí</a>
+                </div>
+                <img class="card-img" src="images/web/carnet.webp" width="593" height="421" loading="lazy" alt="Targeta Soci">
+            </div>
+            <div class="member-more">
+                <p data-i18n="soci.selection">A més, el projecte esportiu també ajuda a que els jugadors del Cèltic Girona puguin ser seleccionats per la Selecció Catalana de Futbol Gaèlic i competir cada tres anys als GAA Euro Games i als GAA World Games.</p>
+                <div>
+                    <p data-i18n="patrocinadors.joinProject.text2">Si representes una empresa o un col·lectiu i vols formar part d’aquest projecte esportiu, contacta’ns per descobrir com podem col·laborar junts. Oferim diferents opcions de col·laboració i ens podem adaptar a totes les necessitats per crear aliances que s’ajustin perfectament a la teva realitat.</p>
+                    <a class="btn btn-line" href="mailto:communications.celticgirona.europe@gaa.ie" data-i18n="patrocinadors.joinProject.link">Envia'ns un correu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prepara entrenaments: porta al planificador de la carpeta sessions/ -->
+    <section id="entrenaments" class="section">
+        <div class="wrap split training">
+            <div>
+                <h2 data-i18n="nav.sessions">Prepara entrenaments</h2>
+                <p data-i18n="training.text">Munta una sessió de futbol gaèlic a mida: tria l’edat, la durada, el nombre de jugadors i jugadores, el nivell i el material, i el planificador et dona els exercicis amb horari i esquemes. També hi pots consultar tota la biblioteca, amb 187 exercicis.</p>
+                <a class="btn btn-green" href="sessions/index.html" data-i18n="training.button">Obre el planificador</a>
+            </div>
+            <div class="drills">
+                <img src="images/web/exercici_1.webp" width="426" height="320" loading="lazy" alt="">
+                <img src="images/web/exercici_2.webp" width="426" height="320" loading="lazy" alt="">
+                <img src="images/web/exercici_3.webp" width="426" height="320" loading="lazy" alt="">
+                <img src="images/web/exercici_4.webp" width="426" height="320" loading="lazy" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trivial. Les preguntes són a trivial-preguntes.js -->
+    <section id="juguem" class="section green trivial">
+        <div class="wrap split">
+            <div>
+                <h2 data-i18n="trivial.title">Aprèn jugant al nostre trivial!</h2>
+                <p data-i18n="trivial.intro">10 preguntes a l’atzar i 20 segons per a cadascuna.</p>
+                <div id="ranking-section" hidden>
+                    <h3 data-i18n="trivial.ranking">Classificació top 3</h3>
+                    <table>
+                        <thead><tr><th data-i18n="trivial.table.player">Jugador</th><th data-i18n="trivial.table.score">Punts</th><th data-i18n="trivial.table.time">Temps (s)</th></tr></thead>
+                        <tbody id="ranking"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="quiz" id="quiz-container">
+                <form id="start">
+                    <label for="player" data-i18n="trivial.playerPlaceholder">Nom</label>
+                    <input id="player" maxlength="24" autocomplete="nickname">
+                    <button class="btn btn-green" id="start-btn" data-i18n="trivial.startButton">Començar el joc</button>
+                </form>
+                <div id="game" hidden>
+                    <div class="quiz-top"><span id="count"></span><span id="timer"></span></div>
+                    <div class="bar"><div id="progress"></div></div>
+                    <h3 id="question" tabindex="-1"></h3>
+                    <div id="answers"></div>
+                    <div id="result" role="status"></div>
+                    <button type="button" class="btn btn-green" id="next" hidden data-i18n="trivial.nextButton">Següent</button>
+                    <button type="button" class="btn btn-green" id="restart" hidden data-i18n="trivial.restartButton">Tornar a jugar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enllaços d'interès -->
+    <section id="enllacos" class="section">
+        <div class="wrap split">
+            <h2 data-i18n="enllacos.title">Enllaços d'Interès</h2>
+            <ul class="enllacos-list">
+                <li><a href="https://www.gaa.ie" target="_blank" rel="noopener"><strong>Gaelic Athletic Association</strong><span>www.gaa.ie</span></a></li>
+                <li><a href="http://www.ladiesgaelic.ie" target="_blank" rel="noopener"><strong>Ladies Gaelic Football</strong><span>www.ladiesgaelic.ie</span></a></li>
+                <li><a href="https://www.gaelicgameseurope.com" target="_blank" rel="noopener"><strong>Gaelic Games Europe</strong><span>www.gaelicgameseurope.com</span></a></li>
+                <li><a href="https://www.gaelicgamesiberia.es" target="_blank" rel="noopener"><strong>Gaelic Games Iberia</strong><span>www.gaelicgamesiberia.es</span></a></li>
+                <li><a href="https://learning.gaa.ie" target="_blank" rel="noopener"><strong>GAA Learning</strong><span>learning.gaa.ie</span></a></li>
+                <li><a href="https://sites.google.com/view/gaelic-catalunya/inici?authuser=0" target="_blank" rel="noopener"><strong>Selecció Catalana Futbol Gaèlic</strong><span>sites.google.com/view/gaelic-catalunya</span></a></li>
+                <li><a href="https://gaelicogalego.gal" target="_blank" rel="noopener"><strong>Asociación Galega de Fútbol Gaélico</strong><span>gaelicogalego.gal</span></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contacte i xarxes socials -->
+    <section id="contacte" class="contacte">
+        <div class="wrap">
             <h2 data-i18n="contact.title">Contacte</h2>
             <div class="contact-grid">
-                <div class="contact-info">
+                <div>
                     <h3 data-i18n="contact.infoTitle">Informació de Contacte</h3>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <strong data-i18n="contact.locationLabel">Ubicació</strong>
-                            <p data-i18n="contact.locationValue">Girona, Catalunya</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <strong data-i18n="contact.emailLabel">Email</strong>
-                            <p><a href="mailto:communications.celticgirona.europe@gaa.ie" data-i18n="contact.emailValue">communications.celticgirona.europe@gaa.ie</a></p>
-                        </div>
-                    </div>
+                    <dl>
+                        <dt data-i18n="contact.locationLabel">Ubicació</dt><dd data-i18n="contact.locationValue">Girona, Catalunya</dd>
+                        <dt data-i18n="contact.emailLabel">Email</dt><dd><a href="mailto:communications.celticgirona.europe@gaa.ie" data-i18n="contact.emailValue">communications.celticgirona.europe@gaa.ie</a></dd>
+                    </dl>
                 </div>
-                <div class="social-links">
-                    <h3>Segueix-nos</h3>
+                <div>
+                    <h3 data-i18n="contact.follow">Segueix-nos</h3>
                     <div class="social-icons">
-                        
-                        <a href="https://www.instagram.com/celticgironagaa/" target="_blank" class="social-icon instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://x.com/CelticGironaGAA" target="_blank" class="social-icon twitter">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="https://www.youtube.com/channel/UC7288irthR574rX_07ryKAw" target="_blank" class="social-icon youtube">
-                            <i class="fab fa-youtube"></i>
-                        </a>
-                        <a href="https://www.tiktok.com/@celticgironagaa" target="_blank" class="social-icon tiktok">
-                            <i class="fab fa-tiktok"></i>
-                        </a>
-                        <a href="https://facebook.com/cèlticgirona" target="_blank" class="social-icon facebook">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
+                        <a href="https://www.instagram.com/celticgironagaa/" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>Instagram</a>
+                        <a href="https://x.com/CelticGironaGAA" target="_blank" rel="noopener"><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>X</a>
+                        <a href="https://www.youtube.com/channel/UC7288irthR574rX_07ryKAw" target="_blank" rel="noopener"><svg viewBox="0 0 576 512" aria-hidden="true"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>YouTube</a>
+                        <a href="https://www.tiktok.com/@celticgironagaa" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg>TikTok</a>
+                        <a href="https://facebook.com/cèlticgirona" target="_blank" rel="noopener"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>Facebook</a>
                     </div>
                 </div>
-            </div>           
-</div>
-</section>
+            </div>
+        </div>
+    </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p data-i18n="footer.copyright">© 2026 Cèltic Girona | Gaèlic Futbol Club</p>
-            <p data-i18n="footer.rights">Tots els drets reservats</p>
+        <div class="wrap">
             <p class="footer-tagline" data-i18n="footer.tagline">🍀 Passió pel futbol gaèlic a Girona ❤️</p>
+            <p><span data-i18n="footer.copyright">© 2026 Cèltic Girona | Gaèlic Futbol Club</span>. <span data-i18n="footer.rights">Tots els drets reservats</span>.</p>
         </div>
     </footer>
 
-    <!-- PDF.js library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.14.305/pdf.min.js"></script>
+    <script src="trivial-preguntes.js"></script>
     <script src="script.js"></script>
 </body>
-
 </html>
