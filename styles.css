@@ -14,6 +14,10 @@
     --body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     /* senyera: quatre barres vermelles sobre fons groc, nou franges iguals */
     --senyera: var(--gold) 0 11.111%, var(--secondary) 0 22.222%, var(--gold) 0 33.333%, var(--secondary) 0 44.444%, var(--gold) 0 55.555%, var(--secondary) 0 66.666%, var(--gold) 0 77.777%, var(--secondary) 0 88.888%, var(--gold) 0;
+    /* bandera irlandesa: verd, blanc i taronja, tres franges verticals iguals */
+    --irlanda: linear-gradient(90deg, #169b62 33.333%, #fff 0 66.666%, #ff883e 0);
+    /* meitat catalana i meitat irlandesa, de costat */
+    --banderes: linear-gradient(var(--senyera)) 0 0 / 50% 100% no-repeat, var(--irlanda) 100% 0 / 50% 100% no-repeat;
     /* serigrafia de la samarreta: la mateixa ona, en els colors reals i en versió discreta */
     --serigrafia: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='88' viewBox='0 0 56 88'%3E%3Cpath d='M0 14A14 14 0 0 1 28 14V37A14 14 0 0 0 56 37V81A14 14 0 0 1 28 81V58A14 14 0 0 0 0 58Z' fill='%231b321c'/%3E%3Cg transform='translate(0 -88)'%3E%3Cpath d='M0 14A14 14 0 0 1 28 14V37A14 14 0 0 0 56 37V81A14 14 0 0 1 28 81V58A14 14 0 0 0 0 58Z' fill='%231b321c'/%3E%3C/g%3E%3C/svg%3E");
     --scales: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='88' viewBox='0 0 56 88'%3E%3Cpath d='M0 14A14 14 0 0 1 28 14V37A14 14 0 0 0 56 37V81A14 14 0 0 1 28 81V58A14 14 0 0 0 0 58Z' fill='%23fff'  fill-opacity='.04'/%3E%3Cg transform='translate(0 -88)'%3E%3Cpath d='M0 14A14 14 0 0 1 28 14V37A14 14 0 0 0 56 37V81A14 14 0 0 1 28 81V58A14 14 0 0 0 0 58Z' fill='%23fff' fill-opacity='.04'/%3E%3C/g%3E%3C/svg%3E");
@@ -80,9 +84,9 @@ p { max-width: 68ch; }
 .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
-/* Portada: la serigrafia de la samarreta, la senyera en diagonal i l'escut */
+/* Portada: la serigrafia de la samarreta, la banda mig catalana i mig irlandesa en diagonal i l'escut */
 .hero { position: relative; display: flex; align-items: center; min-height: min(760px, calc(100svh - 69px)); background: var(--jersey) var(--serigrafia) 50% 0 / 84px 132px; color: var(--white); overflow: hidden; }
-.senyera { position: absolute; inset: 0 auto 0 53%; width: clamp(81px, 9.2vw, 135px); transform: skewX(-12deg); background: linear-gradient(90deg, var(--senyera)); }
+.senyera { position: absolute; inset: 0 auto 0 53%; width: clamp(81px, 9.2vw, 135px); transform: skewX(-12deg); background: linear-gradient(90deg, var(--senyera)) 0 0 / 100% 50% no-repeat, var(--irlanda) 0 100% / 100% 50% no-repeat; }
 .hero-in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30%); align-items: center; justify-content: space-between; gap: 22%; padding-block: 40px; }
 .crest { justify-self: center; width: min(100%, 370px); max-height: calc(100svh - 150px); object-fit: contain; animation: heartbeat 2.4s ease-in-out infinite; }
 @keyframes heartbeat { 50% { transform: scale(1.03); } }
@@ -239,7 +243,7 @@ th { color: var(--gold); }
 
 /* Contacte i peu */
 .contacte { position: relative; padding-block: clamp(100px, 11vw, 150px) 64px; background: var(--dark) var(--scales); color: var(--white); }
-.contacte::before { content: ""; position: absolute; inset: 0 0 auto; height: 45px; background: linear-gradient(var(--senyera)); }
+.contacte::before { content: ""; position: absolute; inset: 8px 0 auto; height: 45px; background: var(--banderes); }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(32px, 6vw, 88px); margin-top: 40px; }
 .contact-grid h3 { margin-bottom: 18px; }
 dt { font-weight: 700; color: var(--gold); }
@@ -274,7 +278,7 @@ dd { margin-bottom: 16px; font-size: 19px; overflow-wrap: anywhere; }
     .hero-text { text-align: center; }
     .hero-text p { margin-inline: auto; }
     .actions { justify-content: center; }
-    .senyera { inset: auto 0 0; width: auto; height: 36px; transform: none; background: linear-gradient(var(--senyera)); }
+    .senyera { inset: auto 0 8px; width: auto; height: 36px; transform: none; background: var(--banderes); }
     .cert { grid-template-columns: minmax(0, 1fr); gap: 0; }
     .teams .cert figcaption { padding: 20px 0 0; }
 }
