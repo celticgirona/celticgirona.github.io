@@ -284,5 +284,5 @@ Per a dubtes o suggeriments sobre la web:
 - Correu: `communications.celticgirona.europe@gaa.ie`
 - Web: `https://www.celticgirona.cat`
 
-© 2026 Cèltic Girona — Gaèlic Futbol Club
+© 2027 Cèltic Girona — Gaèlic Futbol Club
 
